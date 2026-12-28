@@ -1,13 +1,29 @@
-import { h, panel, note, linkButton, list, meter } from '../components/ui.js';
+import { h, panel, meter, linkButton } from '../components/ui.js';
+import { contentPage, href } from '../components/browse.js';
+import { activityList, rows } from '../components/activity.js';
+import { getAll, getActivity } from '../data/progress.js';
+import { getHistory } from '../data/exams.js';
+import { examStats } from '../core/exam.js';
+import { stats, percent } from '../core/stats.js';
 
-export const homeView = () => [
-  note('Sample content. Your lessons and scores will appear here.'),
-  h('h2', {}, 'Continue studying'),
-  panel(h('p', {}, 'Cell Structure and Function'), meter('Topic progress', 40),
-    linkButton('Browse subjects', '#/subjects')),
-  h('h2', {}, 'Due for review'),
-  list([[h('span', {}, 'Flashcards due today'), h('strong', {}, '12')],
-        [h('span', {}, 'Weak topic: Membrane transport'), h('strong', {}, '55%')]]),
-  h('h2', {}, 'Recent scores'),
-  list([[h('span', {}, 'Practice quiz, General Biology'), h('strong', {}, '80.0%')]]),
-];
+export const homeView = () => contentPage(content => {
+  const s = stats(content, getAll(), getActivity());
+  const last = s.recent[0];
+  const exams = examStats(getHistory());
+  return [
+    h('h2', {}, 'Continue studying'),
+    panel(h('p', {}, last ? last.title : 'You have not studied a topic yet.'),
+      meter('Overall progress', percent(s.done, s.total)),
+      linkButton(last ? 'Open topic' : 'Browse subjects', last ? href('topic', last.topic) : '#/subjects')),
+    h('h2', {}, 'Your statistics'),
+    rows([['Subjects', s.subjects.length], ['Chapters', s.chapterCount], ['Topics', s.total],
+      ['Completed topics', s.done], ['Flashcards reviewed', s.reviewed], ['Cards due today', s.due],
+      ['Latest quiz', s.latestQuiz ? `${s.latestQuiz.correct} of ${s.latestQuiz.total}` : 'None recorded'],
+      ['Average best score', s.averageBest === null ? 'None yet' : `${s.averageBest}%`]]),
+    h('h2', {}, 'Examinations'),
+    rows([['Attempts', exams.all?.attempts ?? 0], ['Highest score', exams.all ? `${exams.all.highest}%` : 'None yet'],
+      ['Average score', exams.all ? `${exams.all.average}%` : 'None yet']]),
+    h('h2', {}, 'Recent activity'),
+    activityList(s.recent.slice(0, 5)),
+  ];
+});

@@ -23,7 +23,7 @@ export function settingsView(settings, update) {
     status,
     h('h2', {}, 'Content check'),
     contentCheck(),
-    note('Backup, import and reset arrive in Phase 6.'),
+    note('Backup and import arrive in Phase 6. Reset is on the Progress page.'),
   ];
 }
 

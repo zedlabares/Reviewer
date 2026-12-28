@@ -1,7 +1,9 @@
 import { h, note } from '../components/ui.js';
 import { contentPage, find, breadcrumbs, notFound, href, arr } from '../components/browse.js';
 import { usableQuestions } from '../data/content-loader.js';
-import { getTopic, saveTopic, isComplete } from '../data/progress.js';
+import { getTopic, saveTopic, isComplete, logActivity } from '../data/progress.js';
+import { day } from '../core/spaced-repetition.js';
+import { score } from '../core/scoring.js';
 import { summaryView } from '../components/summary.js';
 import { flashcardsView } from '../components/flashcards.js';
 import { quizView } from '../components/quiz.js';
@@ -26,11 +28,23 @@ export const topicView = (id, setTitle) => contentPage(content => {
       : isComplete(id) ? '✓ Topic completed.'
       : 'To complete this topic, reveal every flashcard answer and finish the quiz.';
   };
-  const save = change => {
+  const log = entry => logActivity({ ...entry, topic: id, date: day() });
+  const save = (change, reviewed) => {
+    const before = getTopic(id);
     let ok = saveTopic(id, change);
+    if (reviewed) log({ type: 'review' });
+    // Log an attempt once, at the moment it reaches the results screen.
+    const q = change.quiz;
+    if (q && q.index >= questions.length && !(before.quiz?.index >= questions.length)) {
+      const { correct, total } = score(questions, q.answers);
+      log({ type: 'quiz', correct, total });
+    }
     const now = getTopic(id);
     const seenAll = cards.every(c => now.flash?.seen?.includes(c.id));
-    if (ok && seenAll && now.best) ok = saveTopic(id, { completed: true });
+    if (ok && seenAll && now.best && !now.completed) {
+      ok = saveTopic(id, { completed: true });
+      log({ type: 'completed' });
+    }
     showStatus(ok);
   };
   showStatus(true);
@@ -41,7 +55,7 @@ export const topicView = (id, setTitle) => contentPage(content => {
     note(topic.description ?? ''),
     status,
     section('Summary', summaryView(summary)),
-    section('Flashcards', flashcardsView(cards, saved.flash, flash => save({ flash }))),
+    section('Flashcards', flashcardsView(cards, saved.flash, (flash, reviewed) => save({ flash }, reviewed))),
     section('Practice Quiz', quizView(questions, saved.quiz, saved.best, (quiz, best) => save({ quiz, best }))),
   ];
 });

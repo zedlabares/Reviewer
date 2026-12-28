@@ -28,3 +28,6 @@ mark{background:var(--mark);color:#14232c;padding:0 .15em}
 .btn.choice{justify-content:flex-start;text-align:left}
 .btn.choice:disabled{color:var(--text)}
 .answer{min-height:var(--tap);width:100%;padding:0 var(--s3);border:1px solid var(--muted);border-radius:var(--radius);background:var(--bg);color:var(--text);font:1rem var(--font)}
+.actions[hidden]{display:none}
+.field{display:block;font-weight:700;margin-bottom:var(--s3)}
+.check{display:flex;align-items:center;gap:var(--s2);min-height:var(--tap)}

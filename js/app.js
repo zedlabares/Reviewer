@@ -1,3 +1,4 @@
+import { submitIfExpired, getActive } from './data/exams.js';
 import { startRouter } from './router.js';
 import { loadSettings } from './data/storage.js';
 import { applySettings, settingsView } from './views/settings.js';
@@ -26,6 +27,16 @@ const updateSettings = change => {
   applySettings(settings);
   return settings;
 };
+
+submitIfExpired();
+// Leaving a running exam asks first. Answers are already saved.
+const inExam = () => location.hash === '#/exams' && getActive();
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#/"]');
+  if (link && inExam() && link.hash !== '#/exams'
+    && !confirm('Leave the exam? Answers are saved, but the timer keeps running.')) event.preventDefault();
+});
+addEventListener('beforeunload', event => { if (inExam()) event.preventDefault(); });
 
 startRouter({
   home: { title: 'Home', view: homeView },
