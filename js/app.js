@@ -7,6 +7,7 @@ import { subjectsView } from './views/subjects.js';
 import { subjectView } from './views/subject.js';
 import { chapterView } from './views/chapter.js';
 import { topicView } from './views/topic.js';
+import { generatorView } from './views/generator.js';
 import { examsView } from './views/exams.js';
 import { progressView } from './views/progress.js';
 
@@ -44,6 +45,7 @@ startRouter({
   subject: { title: 'Subject', view: subjectView, nav: 'subjects' },
   chapter: { title: 'Chapter', view: chapterView, nav: 'subjects' },
   topic: { title: 'Topic', view: topicView, nav: 'subjects' },
+  generator: { title: 'Question Generator', view: generatorView },
   exams: { title: 'Exams', view: examsView },
   progress: { title: 'Progress', view: progressView },
   settings: { title: 'Settings', view: () => settingsView(settings, updateSettings) },

@@ -1,5 +1,6 @@
 import { h, note, list, radioGroup } from '../components/ui.js';
 import { contentPage, arr } from '../components/browse.js';
+import { withBank } from '../data/bank.js';
 import { usableQuestions } from '../data/content-loader.js';
 import { isCorrect } from '../core/scoring.js';
 import { createExam, isExpired } from '../core/exam.js';
@@ -7,7 +8,8 @@ import { ACTIVE, getActive, startExam, saveActive, submitExam, submitIfExpired, 
 
 const TYPES = [['multiple-choice', 'Multiple choice'], ['true-false', 'True or false'], ['identification', 'Identification']];
 
-export const examsView = () => contentPage(content => {
+export const examsView = () => contentPage(loaded => {
+  const content = withBank(loaded);
   const box = h('div', {});
   let timer;
   const stop = () => clearInterval(timer);

@@ -13,3 +13,7 @@ main{padding:var(--s4) var(--s3) calc(7rem + env(safe-area-inset-bottom,0px));ma
   .nav a,.nav [data-route="settings"]{display:flex;justify-content:flex-start;min-height:var(--tap);flex:none;font-size:1rem;padding:0 var(--s2)}
   main{padding:var(--s5)}
 }
+.nav{grid-template-columns:repeat(5,1fr)}
+.nav a{font-size:min(.8125rem,3.3vw)}
+.nav .long{display:none}
+@media (min-width:768px){.nav a{font-size:1rem}.nav .long{display:inline}.nav .short{display:none}}
