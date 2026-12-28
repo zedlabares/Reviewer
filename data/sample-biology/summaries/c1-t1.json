@@ -1,0 +1,8 @@
+{"schemaVersion":1,"topic":"bio-c1-t1","status":"draft",
+ "source":{"kind":"supplementary","note":"Sample text written for testing, not from your course material."},
+ "sections":[
+  {"heading":"Passive transport","body":"Substances move down their concentration gradient without using cellular energy. Simple diffusion crosses the lipid bilayer; facilitated diffusion uses channel or carrier proteins."},
+  {"heading":"Osmosis","body":"Water shows net movement across a selectively permeable membrane toward the side with the higher concentration of solutes that cannot cross."},
+  {"heading":"Active transport","body":"Carrier proteins use energy to move substances against their gradient. The sodium-potassium pump moves 3 sodium ions out and 2 potassium ions in per ATP."}],
+ "keyTerms":[{"term":"Concentration gradient","definition":"A difference in concentration between two regions."},
+  {"term":"Selectively permeable","definition":"Allowing some substances to cross more readily than others."}]}

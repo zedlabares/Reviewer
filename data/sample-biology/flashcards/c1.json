@@ -1,0 +1,49 @@
+{
+ "schemaVersion": 1,
+ "cards": [
+  {
+   "id": "bio-c1-f001",
+   "topic": "bio-c1-t1",
+   "front": "How does facilitated diffusion differ from simple diffusion?",
+   "back": "It needs a membrane protein. Both are passive.",
+   "source": {
+    "kind": "supplementary",
+    "note": "Sample item written for testing."
+   },
+   "status": "draft"
+  },
+  {
+   "id": "bio-c1-f002",
+   "topic": "bio-c1-t1",
+   "front": "What makes a solution hypertonic to a cell?",
+   "back": "A higher concentration of non-penetrating solutes than the cytoplasm.",
+   "source": {
+    "kind": "supplementary",
+    "note": "Sample item written for testing."
+   },
+   "status": "draft"
+  },
+  {
+   "id": "bio-c1-f003",
+   "topic": "bio-c1-t1",
+   "front": "What does one cycle of the sodium-potassium pump move?",
+   "back": "3 sodium ions out and 2 potassium ions in, using 1 ATP.",
+   "source": {
+    "kind": "supplementary",
+    "note": "Sample item written for testing."
+   },
+   "status": "draft"
+  },
+  {
+   "id": "bio-c1-f004",
+   "topic": "bio-c1-t1",
+   "front": "Why can a plant cell resist bursting in pure water?",
+   "back": "Its cell wall pushes back against the incoming water.",
+   "source": {
+    "kind": "supplementary",
+    "note": "Sample item written for testing."
+   },
+   "status": "draft"
+  }
+ ]
+}
