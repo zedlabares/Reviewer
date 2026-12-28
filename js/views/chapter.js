@@ -1,5 +1,6 @@
 import { h, note } from '../components/ui.js';
 import { contentPage, find, linkList, breadcrumbs, notFound, href, counts, arr } from '../components/browse.js';
+import { isComplete } from '../data/progress.js';
 
 export const chapterView = (id, setTitle) => contentPage(content => {
   const found = find(content, 'chapter', id);
@@ -12,7 +13,7 @@ export const chapterView = (id, setTitle) => contentPage(content => {
     note(counts(content, chapter.topics)),
     h('h2', {}, 'Topics'),
     linkList(arr(chapter.topics).map(t => ({
-      to: href('topic', t.id), title: t.title, lines: [t.description ?? ''],
+      to: href('topic', t.id), title: t.title, lines: [t.description ?? '', isComplete(t.id) ? '✓ Completed' : ''],
     }))),
   ];
 });

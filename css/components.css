@@ -21,3 +21,10 @@ legend{font-weight:700;margin-bottom:var(--s2)}
 .crumbs li+li::before{content:"/";padding:0 var(--s2);color:var(--muted)}
 .crumbs a{display:inline-flex;align-items:center;min-height:var(--tap);min-width:var(--tap)}
 .topic-section h2{margin-top:0}
+mark{background:var(--mark);color:#14232c;padding:0 .15em}
+.flashcard{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:var(--s3);width:100%;min-height:12rem;padding:var(--s4);border:2px solid var(--primary);border-radius:var(--radius);background:var(--bg);color:var(--text);font:1.125rem var(--font);cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s3)}
+.choices{display:grid;gap:var(--s2);margin-bottom:var(--s3)}
+.btn.choice{justify-content:flex-start;text-align:left}
+.btn.choice:disabled{color:var(--text)}
+.answer{min-height:var(--tap);width:100%;padding:0 var(--s3);border:1px solid var(--muted);border-radius:var(--radius);background:var(--bg);color:var(--text);font:1rem var(--font)}

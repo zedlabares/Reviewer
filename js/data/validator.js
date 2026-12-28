@@ -63,7 +63,10 @@ export function validate({ subjects, summaries, questions, cards }) {
     const { topic, sections, keyTerms } = entry.data;
     if (topic !== entry.topic) report(entry, `Summary topic should be "${entry.topic}"`);
     if (!items(sections).length) report(entry, 'Missing sections');
-    items(sections).forEach(s => need(entry, s, 'heading', 'body'));
+    items(sections).forEach(s => {
+      need(entry, s, 'heading');
+      if (![s?.body, ...items(s?.paragraphs), ...items(s?.bullets)].some(filled)) report(entry, 'Section has no text');
+    });
     items(keyTerms).forEach(k => need(entry, k, 'term', 'definition'));
     checkReview(entry);
   }
