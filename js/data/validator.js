@@ -42,7 +42,13 @@ export function validate({ subjects, summaries, questions, cards }) {
     unique(entry, entry.data.id);
     need(entry, entry.data, 'title');
     if (!items(entry.data.chapters).length) report(entry, 'Subject has no chapters');
+    const describe = item => {
+      if (item && !filled(item.description)) report(entry, `No description for "${item.id}"`, 'warning');
+    };
+    describe(entry.data);
     for (const chapter of items(entry.data.chapters)) {
+      describe(chapter);
+      items(chapter?.topics).forEach(describe);
       unique(entry, chapter?.id);
       need(entry, chapter, 'title', 'questions', 'flashcards');
       for (const topic of items(chapter?.topics)) {

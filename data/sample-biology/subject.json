@@ -1,5 +1,23 @@
-{"schemaVersion":1,"id":"bio","title":"General Biology (Sample)","chapters":[
- {"id":"bio-c1","title":"The Cell Membrane",
-  "questions":"data/sample-biology/questions/c1.json",
-  "flashcards":"data/sample-biology/flashcards/c1.json",
-  "topics":[{"id":"bio-c1-t1","title":"Movement Across Membranes","summary":"data/sample-biology/summaries/c1-t1.json"}]}]}
+{
+ "schemaVersion": 1,
+ "id": "bio",
+ "title": "General Biology (Sample)",
+ "chapters": [
+  {
+   "id": "bio-c1",
+   "title": "The Cell Membrane",
+   "questions": "data/sample-biology/questions/c1.json",
+   "flashcards": "data/sample-biology/flashcards/c1.json",
+   "topics": [
+    {
+     "id": "bio-c1-t1",
+     "title": "Movement Across Membranes",
+     "summary": "data/sample-biology/summaries/c1-t1.json",
+     "description": "Passive transport, osmosis and active transport."
+    }
+   ],
+   "description": "How the cell membrane controls what enters and leaves a cell."
+  }
+ ],
+ "description": "Sample subject for testing the reviewer. Not from your course material."
+}

@@ -1,26 +1,13 @@
-import { h, note, list } from '../components/ui.js';
-import { loadContent } from '../data/content-loader.js';
+import { note } from '../components/ui.js';
+import { contentPage, linkList, href, counts, arr } from '../components/browse.js';
 
-export function subjectsView() {
-  const box = h('div', {}, note('Loading content…'));
-  loadContent().then(({ subjects, questions, cards, issues }) => {
-    if (!subjects.length) return box.replaceChildren(note('No subjects could be loaded. See Content check in Settings.'));
-    const rows = subjects.flatMap(({ data }) => list_(data.chapters).map(chapter => {
-      const bank = questions.filter(q => q.data.tags?.chapter === chapter.id);
-      const verified = bank.filter(q => q.data.status === 'verified').length;
-      const deck = cards.filter(c => list_(chapter.topics).some(t => t.id === c.data.topic));
-      return [
-        h('div', {}, h('strong', {}, data.title),
-          note(`${chapter.title}: ${list_(chapter.topics).map(t => t.title).join(', ')}`),
-          note(`Questions: ${verified} verified, ${bank.length - verified} draft. Flashcards: ${deck.length}.`)),
-        h('button', { class: 'btn', disabled: true, 'aria-label': `Open ${chapter.title} (not yet available)` }, 'Open'),
-      ];
-    }));
-    box.replaceChildren(
-      note(issues.length ? 'Some content has problems. See Content check in Settings.'
-        : 'Sample content. Topics open in Phase 3.'), list(rows));
-  });
-  return [box];
-}
-
-const list_ = v => (Array.isArray(v) ? v : []);
+export const subjectsView = () => contentPage(content => {
+  if (!content.subjects.length) return [note('No subjects could be loaded. See Content check in Settings.')];
+  return [
+    note(content.issues.length ? 'Some content has problems. See Content check in Settings.' : 'Sample content.'),
+    linkList(content.subjects.map(({ data }) => ({
+      to: href('subject', data.id), title: data.title,
+      lines: [data.description ?? '', counts(content, arr(data.chapters).flatMap(c => arr(c.topics)))],
+    }))),
+  ];
+});

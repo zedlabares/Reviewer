@@ -3,6 +3,9 @@ import { loadSettings } from './data/storage.js';
 import { applySettings, settingsView } from './views/settings.js';
 import { homeView } from './views/home.js';
 import { subjectsView } from './views/subjects.js';
+import { subjectView } from './views/subject.js';
+import { chapterView } from './views/chapter.js';
+import { topicView } from './views/topic.js';
 import { examsView } from './views/exams.js';
 import { progressView } from './views/progress.js';
 
@@ -27,6 +30,9 @@ const updateSettings = change => {
 startRouter({
   home: { title: 'Home', view: homeView },
   subjects: { title: 'Subjects', view: subjectsView },
+  subject: { title: 'Subject', view: subjectView, nav: 'subjects' },
+  chapter: { title: 'Chapter', view: chapterView, nav: 'subjects' },
+  topic: { title: 'Topic', view: topicView, nav: 'subjects' },
   exams: { title: 'Exams', view: examsView },
   progress: { title: 'Progress', view: progressView },
   settings: { title: 'Settings', view: () => settingsView(settings, updateSettings) },
