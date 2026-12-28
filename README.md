@@ -41,3 +41,12 @@ To publish later changes:
 - Keep paths relative (`css/base.css`, not `/css/base.css`).
 
 Anything published here is public, including course materials and answers added later.
+
+## Content (Phase 2)
+`data/index.json` lists each `subject.json`, which lists chapters, topics and their files.
+Each subject folder has `summaries/` (per topic), `questions/` and `flashcards/` (per chapter).
+
+New items are `"status": "draft"`. After checking the answer, explanation and source, set
+`"status": "verified"` and add `"verifiedBy"` and `"verifiedOn"` (YYYY-MM-DD).
+
+Run tests with `npm test` (Node 20 or later; nothing to install).

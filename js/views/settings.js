@@ -1,4 +1,5 @@
-import { h, note, radioGroup } from '../components/ui.js';
+import { h, note, radioGroup, list } from '../components/ui.js';
+import { loadContent } from '../data/content-loader.js';
 import { saveSettings } from '../data/storage.js';
 
 export function applySettings({ theme, fontSize }) {
@@ -20,6 +21,19 @@ export function settingsView(settings, update) {
     radioGroup('Font size', 'fontSize', [['87.5', 'Small'], ['100', 'Default'], ['112.5', 'Large'], ['125', 'Extra large']],
       settings.fontSize, v => change('fontSize', v)),
     status,
+    h('h2', {}, 'Content check'),
+    contentCheck(),
     note('Backup, import and reset arrive in Phase 6.'),
   ];
+}
+
+function contentCheck() {
+  const box = h('div', {}, note('Checking content…'));
+  loadContent().then(({ questions, issues }) => {
+    const errors = issues.filter(i => i.level === 'error').length;
+    box.replaceChildren(
+      note(`${questions.length} questions checked. Errors: ${errors}. Warnings: ${issues.length - errors}.`),
+      list(issues.map(i => [h('span', {}, `${i.level}: ${i.message} (${i.file} ${i.id})`)])));
+  });
+  return box;
 }
