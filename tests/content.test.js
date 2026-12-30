@@ -15,7 +15,7 @@ const broken = change => loadContent(async path => {
 test('sample content loads cleanly and is all draft', async () => {
   const content = await loadContent(read);
   assert.deepEqual(content.issues, []);
-  assert.equal(usableQuestions(content).length, 5);
+  assert.equal(usableQuestions(content).length, 68);
   assert.equal(usableQuestions(content, { verifiedOnly: true }).length, 0);
 });
 
@@ -40,7 +40,7 @@ for (const [name, change, expected] of cases) {
 
 test('invalid questions are excluded', async () => {
   const content = await broken(q => { q[0].answer = 'z'; });
-  assert.equal(usableQuestions(content).length, 4);
+  assert.equal(usableQuestions(content).length, 67);
 });
 
 test('reports unreadable files', async () => {

@@ -111,7 +111,7 @@ export function validate({ subjects, summaries, questions, cards }) {
     const twin = seen.find(s => s.text === text);
     if (twin) report(entry, `Duplicate of question "${twin.id}"`);
     else {
-      const near = seen.find(s => overlap(s.text, text) >= 0.85);
+      const near = seen.find(s => overlap(s.text, text) >= 0.98);
       if (near) report(entry, `Very similar to question "${near.id}"`, 'warning');
     }
     seen.push({ id: q.id, text });

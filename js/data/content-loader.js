@@ -61,10 +61,14 @@ async function readContent(read) {
         const summary = await open(topic.summary);
         if (summary) content.summaries.push({ file: topic.summary, topic: topic.id, data: summary });
       }
-      const bank = chapter?.questions && await open(chapter.questions);
-      if (bank) addAll(content.questions, chapter.questions, bank.questions);
-      const deck = chapter?.flashcards && await open(chapter.flashcards);
-      if (deck) addAll(content.cards, chapter.flashcards, deck.cards);
+      for (const path of (Array.isArray(chapter?.questions) ? chapter.questions : chapter?.questions ? [chapter.questions] : [])) {
+        const bank = await open(path);
+        if (bank) addAll(content.questions, path, bank.questions);
+      }
+      for (const path of (Array.isArray(chapter?.flashcards) ? chapter.flashcards : chapter?.flashcards ? [chapter.flashcards] : [])) {
+        const deck = await open(path);
+        if (deck) addAll(content.cards, path, deck.cards);
+      }
     }
   }
   return { ...content, issues: [...fileIssues, ...validate(content)] };
