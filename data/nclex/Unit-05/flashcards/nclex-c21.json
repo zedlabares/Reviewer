@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c21-t1-fc01",
+      "topic": "nclex-c21-t1",
+      "front": "What is the central focus of Psychosocial and cognitive theories?",
+      "back": "Review the topic-specific concepts in the assigned chapter, then connect them to assessment, safe intervention, and evaluation.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t1-fc02",
+      "topic": "nclex-c21-t1",
+      "front": "What should guide an individualized nursing plan?",
+      "back": "Current assessment findings, client preferences, measurable goals, safety risks, and the client’s response to care.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t1-fc03",
+      "topic": "nclex-c21-t1",
+      "front": "What is the nurse’s first step when an unexpected concern appears?",
+      "back": "Assess the client and collect focused data; respond immediately to threats and escalate as indicated.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t1-fc04",
+      "topic": "nclex-c21-t1",
+      "front": "How should the nurse evaluate an intervention?",
+      "back": "Reassess the client, compare outcomes with expected goals, and revise or escalate the plan when needed.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t1-fc05",
+      "topic": "nclex-c21-t1",
+      "front": "What makes documentation safe and useful?",
+      "back": "It is timely, objective, accurate, and records care provided, relevant communication, and the client’s response.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t2-fc01",
+      "topic": "nclex-c21-t2",
+      "front": "What is the central focus of Moral and psychosexual theories?",
+      "back": "Review the topic-specific concepts in the assigned chapter, then connect them to assessment, safe intervention, and evaluation.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t2-fc02",
+      "topic": "nclex-c21-t2",
+      "front": "What should guide an individualized nursing plan?",
+      "back": "Current assessment findings, client preferences, measurable goals, safety risks, and the client’s response to care.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t2-fc03",
+      "topic": "nclex-c21-t2",
+      "front": "What is the nurse’s first step when an unexpected concern appears?",
+      "back": "Assess the client and collect focused data; respond immediately to threats and escalate as indicated.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t2-fc04",
+      "topic": "nclex-c21-t2",
+      "front": "How should the nurse evaluate an intervention?",
+      "back": "Reassess the client, compare outcomes with expected goals, and revise or escalate the plan when needed.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    },
+    {
+      "id": "nclex-c21-t2-fc05",
+      "topic": "nclex-c21-t2",
+      "front": "What makes documentation safe and useful?",
+      "back": "It is timely, objective, accurate, and records care provided, relevant communication, and the client’s response.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published"
+    }
+  ]
+}

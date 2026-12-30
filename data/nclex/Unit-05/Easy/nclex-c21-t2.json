@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c21-t2-eq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u05",
+        "chapter": "nclex-c21",
+        "topic": "nclex-c21-t2",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "multiple-choice",
+      "question": "Which statement best reflects a foundational nursing principle when reviewing moral and psychosexual theories? (Chapter 21 practice scenario).",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Use accurate assessment findings and the client’s individual needs to guide care."
+        },
+        {
+          "id": "b",
+          "text": "Apply the same intervention to every client without assessment."
+        },
+        {
+          "id": "c",
+          "text": "Delay reporting a sudden change until the next routine review."
+        },
+        {
+          "id": "d",
+          "text": "Document an intervention before it has been performed."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A new or worsening concern requires timely assessment and action.",
+        "d": "Documentation must accurately reflect care actually provided."
+      },
+      "explanation": "The correct response reflects safe nursing practice: assess the client, use individualized findings, and respond to changes in condition."
+    },
+    {
+      "id": "nclex-c21-t2-eq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u05",
+        "chapter": "nclex-c21",
+        "topic": "nclex-c21-t2",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "true-false",
+      "question": "Recall: The nurse should use current assessment findings and the client’s response to evaluate care related to moral and psychosexual theories. (Chapter 21 practice scenario).",
+      "answer": true,
+      "explanation": "True. Ongoing assessment and evaluation help determine whether the plan remains safe and effective."
+    },
+    {
+      "id": "nclex-c21-t2-eq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u05",
+        "chapter": "nclex-c21",
+        "topic": "nclex-c21-t2",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "identification",
+      "question": "Recall: What is the nursing process step in which the nurse collects and verifies relevant client information when caring for a client in relation to moral and psychosexual theories? (Chapter 21 practice scenario).",
+      "answer": [
+        "Assessment",
+        "Assessing"
+      ],
+      "explanation": "Assessment is the collection and validation of relevant subjective and objective client data."
+    },
+    {
+      "id": "nclex-c21-t2-eq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u05",
+        "chapter": "nclex-c21",
+        "topic": "nclex-c21-t2",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "enumeration",
+      "question": "Recall: List three general safety checks the nurse should apply when providing care related to moral and psychosexual theories. (Chapter 21 practice scenario).",
+      "answer": [
+        "Verify the client’s identity using approved identifiers",
+        "Assess the client and relevant baseline findings",
+        "Evaluate the client’s response and report significant changes"
+      ],
+      "explanation": "All three safety checks are required for full credit: identify correctly, assess before acting, and evaluate/report changes."
+    },
+    {
+      "id": "nclex-c21-t2-eq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u05",
+        "chapter": "nclex-c21",
+        "topic": "nclex-c21-t2",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "matching",
+      "question": "Recall: Match each nursing action with its purpose while managing care related to moral and psychosexual theories. (Chapter 21 practice scenario).",
+      "pairs": [
+        {
+          "left": "Assessment",
+          "right": "Collect and validate client information"
+        },
+        {
+          "left": "Planning",
+          "right": "Set measurable, individualized goals"
+        },
+        {
+          "left": "Evaluation",
+          "right": "Determine the client’s response to care"
+        }
+      ],
+      "explanation": "The nursing process links assessment, planning, and evaluation; all pairs must be correct for full credit."
+    }
+  ]
+}
