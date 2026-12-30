@@ -37,16 +37,18 @@ export function parseBackup(raw) {
   return data;
 }
 
-const sameQuestion = (a, b) => a.tags.topic === b.tags.topic && keyOf(a) === keyOf(b);
+const signature = q => `${q.tags.topic}\n${keyOf(q)}`;
 
 /** Works out the result without changing anything. Replace affects only the backup's scope. */
 export function planImport(existing, backup, { replace, keepDuplicates }) {
   const removed = replace ? existing.filter(q => isValid(q) && q.tags && inScope(q, backup.scope)) : [];
   const result = existing.filter(q => !removed.includes(q));
   const ids = new Set(result.map(q => q?.id));
+  const seen = new Set(result.filter(q => q?.tags && typeof q.question === 'string').map(signature));
   let added = 0, duplicates = 0;
   for (const q of backup.questions) {
-    const duplicate = result.some(old => old?.tags && sameQuestion(old, q));
+    const duplicate = seen.has(signature(q));
+    seen.add(signature(q));
     if (duplicate) duplicates++;
     if (duplicate && !keepDuplicates) continue;
     let id = q.id;

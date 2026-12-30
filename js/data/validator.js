@@ -50,10 +50,10 @@ export function validate({ subjects, summaries, questions, cards }) {
       describe(chapter);
       items(chapter?.topics).forEach(describe);
       unique(entry, chapter?.id);
-      need(entry, chapter, 'title', 'questions', 'flashcards');
+      need(entry, chapter, 'title');
       for (const topic of items(chapter?.topics)) {
         unique(entry, topic?.id);
-        need(entry, topic, 'title', 'summary');
+        need(entry, topic, 'title');
         topics.set(topic?.id, { subject: entry.data.id, chapter: chapter.id });
       }
     }

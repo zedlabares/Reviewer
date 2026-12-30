@@ -3,7 +3,7 @@ import { getBank, storedEntries, replaceEntries } from '../data/bank.js';
 import { loadContent } from '../data/content-loader.js';
 import { buildBackup, parseBackup, planImport, inScope, FORMAT_VERSION } from '../core/backup.js';
 
-const MAX_BYTES = 5 * 1024 * 1024;
+const MAX_BYTES = 30 * 1024 * 1024;
 
 export function backupPanel() {
   let names = {}; // topic id -> { subject, chapter, topic }
@@ -41,7 +41,7 @@ export function backupPanel() {
   function save(chosen) {
     const backup = buildBackup(getBank(), chosen, names);
     const name = `reviewer-questions-${chosen.level}-${backup.createdAt.slice(0, 19).replace(/[:T]/g, '-')}.json`;
-    const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 1)], { type: 'application/json' }));
+    const url = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: 'application/json' }));
     const link = h('a', { href: url, download: name });
     document.body.append(link);
     link.click();
@@ -63,7 +63,7 @@ export function backupPanel() {
     backup = undefined; preview.replaceChildren(); message.textContent = '';
     if (!chosen) return;
     try {
-      if (chosen.size > MAX_BYTES) throw new Error('The file is larger than 5 MB, more than the browser can store.');
+      if (chosen.size > MAX_BYTES) throw new Error('The file is larger than 30 MB.');
       backup = parseBackup(await chosen.text());
       showPreview(chosen.name);
     } catch (error) { message.textContent = error.message; }

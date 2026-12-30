@@ -11,7 +11,22 @@ async function fetchJson(path) {
   return response.json();
 }
 
+let cached; // the site's files are read once per visit
+
 export async function loadContent(read = fetchJson) {
+  let content;
+  if (read !== fetchJson) content = await readContent(read);
+  else {
+    cached ??= readContent(read);
+    content = await cached;
+    if (content.issues.some(i => i.message.startsWith('Could not read'))) cached = undefined; // try again next time
+  }
+  // Questions added in the browser join the topic they are tagged with.
+  const own = getBank().map(data => ({ file: 'local', data }));
+  return { ...content, questions: [...content.questions, ...own] };
+}
+
+async function readContent(read) {
   const content = { subjects: [], summaries: [], questions: [], cards: [] };
   const fileIssues = [];
   const fail = (file, message) => fileIssues.push({ level: 'error', file, id: '', message });
@@ -34,25 +49,25 @@ export async function loadContent(read = fetchJson) {
   };
 
   const index = await open('data/index.json');
-  for (const file of list(index?.subjects)) {
-    const subject = await open(file);
+  const files = list(index?.subjects);
+  const subjects = await Promise.all(files.map(open));
+  for (const [i, subject] of subjects.entries()) {
     if (!subject) continue;
-    content.subjects.push({ file, data: subject });
+    content.subjects.push({ file: files[i], data: subject });
     for (const chapter of list(subject.chapters)) {
+      // Summaries, question files and flashcard files are optional.
       for (const topic of list(chapter?.topics)) {
-        const summary = await open(topic?.summary);
+        if (!topic?.summary) continue;
+        const summary = await open(topic.summary);
         if (summary) content.summaries.push({ file: topic.summary, topic: topic.id, data: summary });
       }
-      const bank = await open(chapter?.questions);
+      const bank = chapter?.questions && await open(chapter.questions);
       if (bank) addAll(content.questions, chapter.questions, bank.questions);
-      const deck = await open(chapter?.flashcards);
+      const deck = chapter?.flashcards && await open(chapter.flashcards);
       if (deck) addAll(content.cards, chapter.flashcards, deck.cards);
     }
   }
-  const issues = [...fileIssues, ...validate(content)];
-  // Questions added in the browser join the topic they are tagged with.
-  const own = getBank().map(data => ({ file: 'local', data }));
-  return { ...content, questions: [...content.questions, ...own], issues };
+  return { ...content, issues: [...fileIssues, ...validate(content)] };
 }
 
 /** Questions without errors. Exams must pass verifiedOnly. */

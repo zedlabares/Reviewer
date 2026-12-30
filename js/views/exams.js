@@ -25,7 +25,8 @@ export const examsView = () => contentPage(loaded => {
     const field = (text, el) => h('label', { class: 'field' }, text, el);
     const select = options => h('select', { class: 'answer' }, ...options.map(([v, t]) => h('option', { value: v }, t)));
     const title = h('input', { class: 'answer', value: 'Practice examination', maxlength: 80 });
-    const subject = select(content.subjects.map(s => [s.data.id, s.data.title]));
+    const subject = select([['nclex-', 'All NCLEX-RN units (comprehensive)'],
+      ...content.subjects.map(s => [s.data.id, s.data.title])]);
     const difficulty = select([['', 'All levels'], ['easy', 'Easy'], ['moderate', 'Moderate'], ['hard', 'Hard']]);
     const count = h('input', { class: 'answer', type: 'number', min: 1, value: 10 });
     const minutes = h('input', { class: 'answer', type: 'number', min: 0, max: 600, value: 15 });
@@ -38,7 +39,7 @@ export const examsView = () => contentPage(loaded => {
     const drafts = check('Include draft (unverified) questions', false);
     const info = h('p', { role: 'status' });
     const pool = () => usableQuestions(content, { verifiedOnly: !drafts.input.checked }).filter(q =>
-      q.tags.subject === subject.value && (!difficulty.value || q.tags.difficulty === difficulty.value)
+      (subject.value === 'nclex-' ? q.tags.subject.startsWith('nclex-') : q.tags.subject === subject.value) && (!difficulty.value || q.tags.difficulty === difficulty.value)
       && types.some(t => t.input.checked && t.v === q.type));
     const start = button('Start exam', () => {
       const found = pool();

@@ -37,7 +37,8 @@ export const progressView = () => contentPage(function build(content) {
   return [
     meter('Overall completion', percent(s.done, s.total)),
     h('h2', {}, 'Subjects and chapters'),
-    ...s.subjects.map(subject => panel(bar(subject.title, subject), ...subject.chapters.flatMap(c => [
+    ...s.subjects.map(subject => h('details', { class: 'panel', open: subject.topics.some(t => t.best || t.completed) },
+      h('summary', { class: 'tap' }, `${subject.title} (${subject.done} of ${subject.total} topics)`), bar(subject.title, subject), ...subject.chapters.flatMap(c => [
       bar(c.title, c),
       list(c.topics.map(t => [h('a', { class: 'tap', href: href('topic', t.id) }, t.title),
         h('span', {}, `${t.completed ? '✓ Completed' : '○ Not completed'}. Best quiz: ${t.best ? `${t.best.correct} of ${t.best.total}` : 'none'}`)])),
