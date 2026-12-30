@@ -22,7 +22,12 @@ jobs:
       - name: Collect website files
         run: |
           mkdir _site
-          cp -r index.html favicon.svg css js vendor _site/
+          # Each release gets its own folder, so cached old and new files never mix.
+          V="v-${GITHUB_SHA::8}"
+          mkdir "_site/$V"
+          cp -r css js "_site/$V/"
+          cp favicon.svg _site/
+          sed -e "s#href=\"css/#href=\"$V/css/#g" -e "s#src=\"js/#src=\"$V/js/#g" index.html > _site/index.html
           # Content folder, added in Phase 2
           if [ -d data ]; then cp -r data _site/; fi
       - uses: actions/upload-pages-artifact@v5
