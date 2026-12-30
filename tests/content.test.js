@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { loadContent, usableQuestions } from '../js/data/content-loader.js';
 
-const read = async path => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url)));
 const BANK = 'data/sample-biology/questions/c1.json';
+// The site ships no sample questions, so tests supply their own.
+const read = async path => JSON.parse(await readFile(new URL(path === BANK ? 'fixtures/questions.json' : `../${path}`, import.meta.url)));
 const broken = change => loadContent(async path => {
   const data = await read(path);
   if (path === BANK) change(data.questions);

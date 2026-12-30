@@ -1,4 +1,4 @@
-export const TYPES = ['multiple-choice', 'true-false', 'identification'];
+export const TYPES = ['multiple-choice', 'true-false', 'identification', 'enumeration', 'matching'];
 export const DIFFICULTIES = ['easy', 'moderate', 'hard'];
 export const SKILLS = ['understanding', 'application', 'analysis', 'problem-solving'];
 const STATUSES = ['draft', 'verified'];
@@ -89,6 +89,10 @@ export function validate({ subjects, summaries, questions, cards }) {
     if (q.type === 'true-false' && typeof q.answer !== 'boolean') report(entry, 'Answer must be true or false');
     if (q.type === 'identification' && !(items(q.answer).length && q.answer.every(filled)))
       report(entry, 'Answer must be a list of accepted answers');
+    if (q.type === 'enumeration' && !(items(q.answer).length >= 2 && q.answer.every(filled)))
+      report(entry, 'Answer must list at least 2 items');
+    if (q.type === 'matching' && !(items(q.pairs).length >= 2 && q.pairs.every(p => filled(p?.left) && filled(p?.right))))
+      report(entry, 'Needs at least 2 complete pairs');
     if (q.type === 'multiple-choice') {
       const choices = items(q.choices);
       const keys = choices.map(c => c?.id);

@@ -1,5 +1,6 @@
 import { h, note } from './ui.js';
-import { isCorrect, score } from '../core/scoring.js';
+import { writtenAnswer } from './written-answer.js';
+import { isCorrect, score, correctText } from '../core/scoring.js';
 
 export function quizView(questions, saved, best, save) {
   if (!questions.length) return [note('No questions are available for this topic.')];
@@ -23,9 +24,6 @@ export function quizView(questions, saved, best, save) {
     draw();
     box.querySelector('[data-focus]')?.focus();
   };
-  const label = (q, value) => q.type === 'multiple-choice' ? q.choices.find(c => c.id === value)?.text
-    : q.type === 'true-false' ? (value ? 'True' : 'False') : value;
-
   function results() {
     const r = score(questions, state.answers);
     return [
@@ -46,7 +44,14 @@ export function quizView(questions, saved, best, save) {
     const soFar = score(questions, state.answers).correct;
 
     let controls;
-    if (q.type === 'identification') {
+    if (q.type === 'enumeration' || q.type === 'matching') {
+      let draft = given;
+      const warn = h('p', { role: 'alert' });
+      controls = [writtenAnswer(q, given, v => { draft = v; }, answered), warn, answered ? '' : button('Check answer', () => {
+        if (!draft || (q.type === 'matching' && q.pairs.some((_, i) => !draft[i]))) warn.textContent = 'Complete your answer first.';
+        else answer(draft);
+      })];
+    } else if (q.type === 'identification') {
       const input = h('input', { class: 'answer', 'aria-label': 'Your answer', autocomplete: 'off', disabled: answered, value: given ?? '' });
       const submit = () => input.value.trim() && answer(input.value.trim());
       input.addEventListener('keydown', e => {
@@ -70,7 +75,7 @@ export function quizView(questions, saved, best, save) {
       h('p', { tabindex: '-1', 'data-focus': !answered }, h('strong', {}, q.question)),
       h('div', { class: 'choices' }, ...controls),
       answered ? h('div', { class: 'feedback', role: 'status' },
-        h('p', {}, h('strong', {}, correct ? '✓ Correct.' : `✗ Incorrect. Correct answer: ${label(q, q.type === 'identification' ? q.answer[0] : q.answer)}`)),
+        h('p', {}, h('strong', {}, correct ? '✓ Correct.' : `✗ Incorrect. Correct answer: ${correctText(q)}`)),
         h('p', {}, q.explanation),
         !correct && q.choiceNotes?.[given] ? h('p', {}, `About your choice: ${q.choiceNotes[given]}`) : '') : '',
       answered ? h('button', { type: 'button', class: 'btn primary', 'data-focus': true },

@@ -54,6 +54,7 @@ export const topicView = (id, setTitle) => contentPage(content => {
       [chapter.title, href('chapter', chapter.id)], [topic.title]),
     note(topic.description ?? ''),
     status,
+    h('p', {}, h('a', { class: 'btn primary', href: href('questions', id) }, `Manage questions (${questions.length})`)),
     section('Summary', summaryView(summary)),
     section('Flashcards', flashcardsView(cards, saved.flash, (flash, reviewed) => save({ flash }, reviewed))),
     section('Practice Quiz', quizView(questions, saved.quiz, saved.best, (quiz, best) => save({ quiz, best }))),

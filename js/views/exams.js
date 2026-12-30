@@ -2,11 +2,12 @@ import { h, note, list, radioGroup } from '../components/ui.js';
 import { contentPage, arr } from '../components/browse.js';
 import { withBank } from '../data/bank.js';
 import { usableQuestions } from '../data/content-loader.js';
-import { isCorrect } from '../core/scoring.js';
+import { writtenAnswer } from '../components/written-answer.js';
+import { isCorrect, answerText as label, correctText } from '../core/scoring.js';
 import { createExam, isExpired } from '../core/exam.js';
 import { ACTIVE, getActive, startExam, saveActive, submitExam, submitIfExpired, getHistory } from '../data/exams.js';
 
-const TYPES = [['multiple-choice', 'Multiple choice'], ['true-false', 'True or false'], ['identification', 'Identification']];
+const TYPES = [['multiple-choice', 'Multiple choice'], ['true-false', 'True or false'], ['identification', 'Identification'], ['enumeration', 'Enumeration'], ['matching', 'Matching type']];
 
 export const examsView = () => contentPage(loaded => {
   const content = withBank(loaded);
@@ -20,9 +21,6 @@ export const examsView = () => contentPage(loaded => {
     return el;
   };
   const row = (...nodes) => h('div', { class: 'actions' }, ...nodes);
-  const label = (q, v) => v === undefined ? 'No answer' : q.type === 'multiple-choice'
-    ? q.choices.find(c => c.id === v)?.text : q.type === 'true-false' ? (v ? 'True' : 'False') : v;
-
   function setup() {
     const field = (text, el) => h('label', { class: 'field' }, text, el);
     const select = options => h('select', { class: 'answer' }, ...options.map(([v, t]) => h('option', { value: v }, t)));
@@ -88,7 +86,9 @@ export const examsView = () => contentPage(loaded => {
       const q = exam.questions[exam.index];
       let input;
       const set = v => { if (v === '') delete exam.answers[q.id]; else exam.answers[q.id] = v; save(); grid(); };
-      if (q.type === 'identification') {
+      if (q.type === 'enumeration' || q.type === 'matching') {
+        input = writtenAnswer(q, exam.answers[q.id], set);
+      } else if (q.type === 'identification') {
         input = h('input', { class: 'answer', 'aria-label': 'Your answer', autocomplete: 'off', value: exam.answers[q.id] ?? '' });
         input.addEventListener('input', () => set(input.value.trim()));
       } else {
@@ -165,7 +165,7 @@ export const examsView = () => contentPage(loaded => {
       !r.questions ? note('Details are kept only for the 10 newest attempts.') : !wrong.length ? note('None.') : '',
       ...wrong.map(q => h('div', { class: 'panel' }, h('p', {}, q.scenario ?? ''), h('p', {}, h('strong', {}, q.question)),
         h('p', {}, `Your answer: ${label(q, r.answers[q.id])}`),
-        h('p', {}, `Correct answer: ${label(q, q.type === 'identification' ? q.answer[0] : q.answer)}`),
+        h('p', {}, `Correct answer: ${correctText(q)}`),
         h('p', {}, q.explanation))));
   }
 

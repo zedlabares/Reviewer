@@ -1,3 +1,4 @@
+import { getBank } from './bank.js';
 import { validate } from './validator.js';
 
 const SCHEMA = 1;
@@ -48,7 +49,10 @@ export async function loadContent(read = fetchJson) {
       if (deck) addAll(content.cards, chapter.flashcards, deck.cards);
     }
   }
-  return { ...content, issues: [...fileIssues, ...validate(content)] };
+  const issues = [...fileIssues, ...validate(content)];
+  // Questions added in the browser join the topic they are tagged with.
+  const own = getBank().map(data => ({ file: 'local', data }));
+  return { ...content, questions: [...content.questions, ...own], issues };
 }
 
 /** Questions without errors. Exams must pass verifiedOnly. */

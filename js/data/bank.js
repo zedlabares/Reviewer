@@ -19,30 +19,36 @@ function write(list) {
   try { localStorage.setItem(KEY, JSON.stringify(list)); return true; } catch { return false; }
 }
 
-/** Adds a question, or updates the one with the same id. Returns '' or a message. */
-export function saveQuestion(input, { subject, topic, difficulty }, date, id) {
+/** Adds a question to a topic, or updates the one with the same id. Returns '' or a message. */
+export function saveQuestion(input, tags, date, id) {
   const error = problem(input);
   if (error) return error;
   const all = raw();
-  if (getBank().some(q => q.id !== id && keyOf(q) === keyOf(input))) return 'This question is already in the Question Bank.';
+  if (getBank().some(q => q.id !== id && q.tags.topic === tags.topic && keyOf(q) === keyOf(input)))
+    return 'This topic already has that question.';
   const at = id ? all.findIndex(q => q?.id === id) : -1;
   if (id && at < 0) return 'This question was deleted. Cancel and add it again.';
   const old = all[at];
-  const saved = { ...old, ...input, id: id ?? `my-${Date.now()}-${all.length}`, revision: (old?.revision ?? 0) + 1,
-    subjectTitle: subject, tags: { ...old?.tags, subject: `my:${subject.toLowerCase()}`, chapter: 'my', topic, difficulty,
-      skill: old?.tags?.skill ?? 'understanding' }, status: 'verified', verifiedBy: 'you', verifiedOn: date };
-  if (saved.type !== 'multiple-choice') delete saved.choices;
-  delete saved.choiceNotes;
+  const saved = { ...input, id: id ?? `my-${Date.now()}-${all.length}`, revision: (old?.revision ?? 0) + 1,
+    tags, status: 'verified', verifiedBy: 'you', verifiedOn: date };
   if (at < 0) all.push(saved); else all[at] = saved;
   return write(all) ? '' : 'Not saved. Browser storage is full or blocked.';
 }
 export const removeQuestion = id => write(raw().filter(q => q?.id !== id));
 
-/** Lets the exam page treat saved questions like other content. */
+/** Relinks a question saved before questions belonged to topics. */
+export const moveQuestion = (id, place) =>
+  write(raw().map(q => (q?.id === id ? { ...q, tags: { ...q.tags, ...place } } : q)));
+
+/** Keeps older, unlinked questions available on the exam page under their typed subject. */
 export function withBank(content) {
-  const bank = getBank();
-  const subjects = new Map(bank.map(q => [q.tags.subject, q.subjectTitle]));
-  return { ...content,
-    subjects: [...content.subjects, ...[...subjects].map(([id, title]) => ({ data: { id, title: `${title} (saved)` } }))],
-    questions: [...content.questions, ...bank.map(data => ({ data }))] };
+  const subjects = new Map(getBank().filter(q => q.tags.subject.startsWith('my:'))
+    .map(q => [q.tags.subject, q.subjectTitle]));
+  return { ...content, subjects: [...content.subjects,
+    ...[...subjects].map(([id, title]) => ({ data: { id, title: `${title} (saved)` } }))] };
 }
+
+/** Every stored entry, including any this version cannot read, so a restore keeps them. */
+export const storedEntries = raw;
+/** One write: it either succeeds completely or leaves the old data in place. */
+export const replaceEntries = write;
