@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c32-t2",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core idea",
+      "body": "This review section organizes the key nursing concepts associated with magnesium sulfate and rh immune globulin. Use the chapter in Saunders as the assigned reading and add class notes or instructor guidance where needed."
+    },
+    {
+      "heading": "Assessment and nursing priorities",
+      "bullets": [
+        "Obtain focused, accurate assessment data and compare findings with the client’s baseline.",
+        "Identify actual or potential threats to safety and prioritize urgent changes.",
+        "Use individualized, evidence-informed interventions within the nurse’s scope and current policy."
+      ]
+    },
+    {
+      "heading": "Implementation and evaluation",
+      "bullets": [
+        "Explain care in language the client can understand and confirm understanding when teaching.",
+        "Document objective findings, interventions, communication, and the client’s response.",
+        "Reassess after interventions and escalate unexpected or worsening findings promptly."
+      ]
+    },
+    {
+      "heading": "NCLEX review approach",
+      "body": "For scenario questions, identify the most urgent cue, determine what information is missing, choose the safest action within nursing scope, and evaluate the outcome. These are general study frameworks; topic-specific clinical details should be checked against the assigned chapter and current clinical references."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Assessment",
+      "definition": "Systematic collection and validation of subjective and objective client information."
+    },
+    {
+      "term": "Priority",
+      "definition": "The need or problem that requires attention first based on urgency and risk."
+    },
+    {
+      "term": "Evaluation",
+      "definition": "Determining whether the client responded as expected and whether the plan should change."
+    }
+  ]
+}
