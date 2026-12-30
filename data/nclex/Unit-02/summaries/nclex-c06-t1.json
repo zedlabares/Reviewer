@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c06-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Autonomy supports a capable client's right to make informed decisions, including refusing treatment. Beneficence means acting for the client's benefit; nonmaleficence means avoiding harm; justice concerns fairness.",
+        "Informed consent requires adequate information, understanding, voluntariness, and capacity. The provider performing the procedure is responsible for explaining it; the nurse may witness the signature and identify unanswered questions.",
+        "Confidentiality requires sharing client information only with authorized people for legitimate care or legal purposes. Document objectively, promptly, and according to policy."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Ethical principles"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Use autonomy, beneficence, nonmaleficence, justice, fidelity, and veracity to analyze dilemmas. Respect informed choices while clarifying risks and alternatives."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Consent and refusal"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Assess whether the client can understand and decide. Do not coerce. Notify the responsible provider when the client has questions or refuses a proposed intervention."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Legal accountability"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Know the difference between negligence, malpractice, assault, battery, and false imprisonment. Follow scope-of-practice rules and report unsafe practice through proper channels."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Autonomy respects a capable client's informed choices, including refusal",
+      "definition": "Autonomy respects a capable client's informed choices, including refusal."
+    },
+    {
+      "term": "Informed consent requires understanding and voluntary agreement; do not pressure a client to sign",
+      "definition": "Informed consent requires understanding and voluntary agreement; do not pressure a client to sign."
+    },
+    {
+      "term": "Protect confidentiality and document facts objectively",
+      "definition": "Protect confidentiality and document facts objectively."
+    }
+  ]
+}

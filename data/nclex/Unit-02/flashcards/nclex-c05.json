@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c05-t1-fc01",
+      "topic": "nclex-c05-t1",
+      "front": "What should you remember about a cultural preference should be assessed individually, not presumed from ethnicity?",
+      "back": "A cultural preference should be assessed individually, not presumed from ethnicity.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc02",
+      "topic": "nclex-c05-t1",
+      "front": "What should you remember about a qualified interpreter supports accurate communication and informed consent?",
+      "back": "A qualified interpreter supports accurate communication and informed consent.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc03",
+      "topic": "nclex-c05-t1",
+      "front": "What should you remember about complementary therapies should be discussed respectfully and assessed for safety and interactions?",
+      "back": "Complementary therapies should be discussed respectfully and assessed for safety and interactions.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc04",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Individualized assessment…",
+      "back": "Individualized assessment",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc05",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Ask the client which practices are important and how th…",
+      "back": "Ask the client which practices are important and how they want these incorporated into care. Culture is personal and varies within every community.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc06",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Communication and consent…",
+      "back": "Communication and consent",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc07",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Use qualified interpreters for important health communi…",
+      "back": "Use qualified interpreters for important health communication. Confirm understanding with teach-back and obtain informed consent from the client with decision-making capacity.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc08",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Safe, respectful planning…",
+      "back": "Safe, respectful planning",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c05-t1-fc09",
+      "topic": "nclex-c05-t1",
+      "front": "Summarize this practice point: Accommodate safe dietary, modesty, spiritual, and famil…",
+      "back": "Accommodate safe dietary, modesty, spiritual, and family preferences when possible. Explain clearly when a requested practice creates a safety concern.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

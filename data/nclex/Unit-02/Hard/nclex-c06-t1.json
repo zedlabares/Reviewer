@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c06-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u02",
+        "chapter": "nclex-c06",
+        "topic": "nclex-c06-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A client situation raises a concern related to ethical and legal issues. Which nursing response best applies safe practice?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Autonomy respects a capable client's informed choices, including refusal."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because autonomy respects a capable client's informed choices, including refusal. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c06-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u02",
+        "chapter": "nclex-c06",
+        "topic": "nclex-c06-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Complex clinical judgment: Informed consent requires understanding and voluntary agreement; do not pressure a client to sign.",
+      "answer": true,
+      "explanation": "True. Informed consent requires understanding and voluntary agreement; do not pressure a client to sign. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c06-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u02",
+        "chapter": "nclex-c06",
+        "topic": "nclex-c06-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Complex clinical judgment: Identify the key nursing concept described by this statement: Protect confidentiality and document facts objectively.",
+      "answer": [
+        "Protect confidentiality and document facts objectively"
+      ],
+      "explanation": "An acceptable response is “Protect confidentiality and document facts objectively.” This concept is central to ethical and legal issues."
+    },
+    {
+      "id": "nclex-c06-t1-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u02",
+        "chapter": "nclex-c06",
+        "topic": "nclex-c06-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Complex clinical judgment: List at least two important assessment or safety points related to ethical and legal issues.",
+      "answer": [
+        "Autonomy respects a capable client's informed choices, including refusal",
+        "Informed consent requires understanding and voluntary agreement; do not pressure a client to sign",
+        "Protect confidentiality and document facts objectively"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c06-t1-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u02",
+        "chapter": "nclex-c06",
+        "topic": "nclex-c06-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Complex clinical judgment: Match each nursing focus with the related concept in ethical and legal issues.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Autonomy respects a capable client's informed choices, including refusal"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Informed consent requires understanding and voluntary agreement; do not pressure a client to sign"
+        },
+        {
+          "left": "Safety response",
+          "right": "Protect confidentiality and document facts objectively"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

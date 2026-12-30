@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c07-t1-fc01",
+      "topic": "nclex-c07-t1",
+      "front": "What should you remember about do not delegate nursing assessment, clinical judgment, or evaluation?",
+      "back": "Do not delegate nursing assessment, clinical judgment, or evaluation.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc02",
+      "topic": "nclex-c07-t1",
+      "front": "What should you remember about delegate predictable tasks for stable clients to competent personnel within policy?",
+      "back": "Delegate predictable tasks for stable clients to competent personnel within policy.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc03",
+      "topic": "nclex-c07-t1",
+      "front": "What should you remember about prioritize immediate threats to life and report significant changes promptly?",
+      "back": "Prioritize immediate threats to life and report significant changes promptly.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc04",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Prioritization…",
+      "back": "Prioritization",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc05",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Address immediate threats first: airway compromise, sev…",
+      "back": "Address immediate threats first: airway compromise, severe breathing difficulty, signs of shock, acute neurological change, and uncontrolled bleeding.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc06",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Delegation…",
+      "back": "Delegation",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc07",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Match the task to the client's stability, task predicta…",
+      "back": "Match the task to the client's stability, task predictability, worker competence, and local policy. Give clear directions and specify what findings must be reported.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc08",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Emergency leadership…",
+      "back": "Emergency leadership",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c07-t1-fc09",
+      "topic": "nclex-c07-t1",
+      "front": "Summarize this practice point: Use the chain of command when concerns are unresolved. …",
+      "back": "Use the chain of command when concerns are unresolved. In emergencies, communicate roles, reassess frequently, and document actions after immediate threats are managed.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

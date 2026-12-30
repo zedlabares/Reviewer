@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c10-t1-mq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c10",
+        "topic": "nclex-c10-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A nurse is reviewing vital signs and laboratory reference intervals with a client. Which action is most appropriate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Use the reporting laboratory's reference interval when interpreting results."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because use the reporting laboratory's reference interval when interpreting results. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c10-t1-mq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c10",
+        "topic": "nclex-c10-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Clinical application: Interpret vital signs and laboratory values alongside symptoms and trends.",
+      "answer": true,
+      "explanation": "True. Interpret vital signs and laboratory values alongside symptoms and trends. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c10-t1-mq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c10",
+        "topic": "nclex-c10-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Clinical application: Identify the key nursing concept described by this statement: Reassess unexpected findings and escalate critical changes promptly.",
+      "answer": [
+        "Reassess unexpected findings and escalate critical changes promptly"
+      ],
+      "explanation": "An acceptable response is “Reassess unexpected findings and escalate critical changes promptly.” This concept is central to vital signs and laboratory reference intervals."
+    },
+    {
+      "id": "nclex-c10-t1-mq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c10",
+        "topic": "nclex-c10-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Clinical application: List at least two important assessment or safety points related to vital signs and laboratory reference intervals.",
+      "answer": [
+        "Use the reporting laboratory's reference interval when interpreting results",
+        "Interpret vital signs and laboratory values alongside symptoms and trends",
+        "Reassess unexpected findings and escalate critical changes promptly"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c10-t1-mq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c10",
+        "topic": "nclex-c10-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Clinical application: Match each nursing focus with the related concept in vital signs and laboratory reference intervals.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Use the reporting laboratory's reference interval when interpreting results"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Interpret vital signs and laboratory values alongside symptoms and trends"
+        },
+        {
+          "left": "Safety response",
+          "right": "Reassess unexpected findings and escalate critical changes promptly"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

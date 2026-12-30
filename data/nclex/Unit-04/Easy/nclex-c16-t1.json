@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c16-t1-eq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c16",
+        "topic": "nclex-c16-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "Which statement best describes provision of a safe environment?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hand hygiene is a core measure for preventing infection transmission."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because hand hygiene is a core measure for preventing infection transmission. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c16-t1-eq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c16",
+        "topic": "nclex-c16-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Recall check: Fall prevention should be individualized to the client's assessed risks.",
+      "answer": true,
+      "explanation": "True. Fall prevention should be individualized to the client's assessed risks. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c16-t1-eq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c16",
+        "topic": "nclex-c16-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Recall check: Identify the key nursing concept described by this statement: Use two approved identifiers and verify allergies before care.",
+      "answer": [
+        "Use two approved identifiers and verify allergies before care"
+      ],
+      "explanation": "An acceptable response is “Use two approved identifiers and verify allergies before care.” This concept is central to provision of a safe environment."
+    },
+    {
+      "id": "nclex-c16-t1-eq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c16",
+        "topic": "nclex-c16-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Recall check: List at least two important assessment or safety points related to provision of a safe environment.",
+      "answer": [
+        "Hand hygiene is a core measure for preventing infection transmission",
+        "Fall prevention should be individualized to the client's assessed risks",
+        "Use two approved identifiers and verify allergies before care"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c16-t1-eq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c16",
+        "topic": "nclex-c16-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Recall check: Match each nursing focus with the related concept in provision of a safe environment.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Hand hygiene is a core measure for preventing infection transmission"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Fall prevention should be individualized to the client's assessed risks"
+        },
+        {
+          "left": "Safety response",
+          "right": "Use two approved identifiers and verify allergies before care"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

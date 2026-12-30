@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c05-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Ask each client about personal health beliefs, preferred practices, food needs, family involvement, and spiritual preferences rather than assuming these from cultural background.",
+        "Use a qualified medical interpreter when language support is needed. Speak to the client, use short clear statements, and avoid relying on children or untrained relatives for clinical interpretation.",
+        "Explore complementary therapies without judgment. Assess possible interactions or safety concerns and collaborate with the client and care team."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Individualized assessment"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Ask the client which practices are important and how they want these incorporated into care. Culture is personal and varies within every community."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Communication and consent"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Use qualified interpreters for important health communication. Confirm understanding with teach-back and obtain informed consent from the client with decision-making capacity."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Safe, respectful planning"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Accommodate safe dietary, modesty, spiritual, and family preferences when possible. Explain clearly when a requested practice creates a safety concern."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "A cultural preference should be assessed individually, not presumed from ethnicity",
+      "definition": "A cultural preference should be assessed individually, not presumed from ethnicity."
+    },
+    {
+      "term": "A qualified interpreter supports accurate communication and informed consent",
+      "definition": "A qualified interpreter supports accurate communication and informed consent."
+    },
+    {
+      "term": "Complementary therapies should be discussed respectfully and assessed for safety and interactions",
+      "definition": "Complementary therapies should be discussed respectfully and assessed for safety and interactions."
+    }
+  ]
+}

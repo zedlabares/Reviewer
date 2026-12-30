@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c20-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Tube care may involve enteral feeding tubes, drainage tubes, and other devices. Nursing care depends on the device's purpose, placement, prescribed use, and facility policy.",
+        "Verify tube type, placement requirements, prescribed use, and relevant assessment before use. Do not rely on appearance or an unapproved bedside method to confirm placement.",
+        "Maintain patency using the prescribed flushing procedure, secure the tube, monitor output when applicable, and provide skin and mucosal care.",
+        "Observe for displacement, blockage, leakage, bleeding, infection, aspiration, and unexpected pain or respiratory changes. Stop use and escalate concerns according to policy."
+      ]
+    },
+    {
+      "heading": "Before use",
+      "paragraphs": [
+        "Confirm the device and placement using the method required by policy. Check the order and assess for contraindications or signs of displacement."
+      ]
+    },
+    {
+      "heading": "Routine care",
+      "paragraphs": [
+        "Secure tubing, maintain prescribed patency measures, measure output when required, and protect surrounding skin and mucosa."
+      ]
+    },
+    {
+      "heading": "Complication response",
+      "paragraphs": [
+        "Recognize blockage, displacement, leakage, infection, aspiration, or bleeding. Do not force a blocked tube; follow protocol and notify the appropriate clinician."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Confirm tube placement using the approved method before use",
+      "definition": "Confirm tube placement using the approved method before use."
+    },
+    {
+      "term": "Secure tubing and provide skin or mucosal care",
+      "definition": "Secure tubing and provide skin or mucosal care."
+    },
+    {
+      "term": "Do not force a blocked tube; follow protocol and report concerns",
+      "definition": "Do not force a blocked tube; follow protocol and report concerns."
+    }
+  ]
+}

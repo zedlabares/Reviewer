@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c15-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c15",
+        "topic": "nclex-c15-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A client situation raises a concern related to health and physical assessment of the adult client. Which nursing response best applies safe practice?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Inspection, palpation, percussion, and auscultation are core physical assessment techniques."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because inspection, palpation, percussion, and auscultation are core physical assessment techniques. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c15-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c15",
+        "topic": "nclex-c15-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Complex clinical judgment: A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline.",
+      "answer": true,
+      "explanation": "True. A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c15-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c15",
+        "topic": "nclex-c15-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Complex clinical judgment: Identify the key nursing concept described by this statement: Acute deterioration requires prompt reassessment and escalation.",
+      "answer": [
+        "Acute deterioration requires prompt reassessment and escalation"
+      ],
+      "explanation": "An acceptable response is “Acute deterioration requires prompt reassessment and escalation.” This concept is central to health and physical assessment of the adult client."
+    },
+    {
+      "id": "nclex-c15-t1-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c15",
+        "topic": "nclex-c15-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Complex clinical judgment: List at least two important assessment or safety points related to health and physical assessment of the adult client.",
+      "answer": [
+        "Inspection, palpation, percussion, and auscultation are core physical assessment techniques",
+        "A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline",
+        "Acute deterioration requires prompt reassessment and escalation"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c15-t1-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c15",
+        "topic": "nclex-c15-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Complex clinical judgment: Match each nursing focus with the related concept in health and physical assessment of the adult client.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Inspection, palpation, percussion, and auscultation are core physical assessment techniques"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline"
+        },
+        {
+          "left": "Safety response",
+          "right": "Acute deterioration requires prompt reassessment and escalation"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

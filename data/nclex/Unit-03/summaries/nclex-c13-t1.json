@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c13-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Verify the prescription, solution, rate, access type, and patient before initiating or changing an infusion. Use an infusion pump when indicated and follow compatibility guidance.",
+        "Assess the IV site and surrounding tissue for pain, swelling, coolness, redness, leakage, and changes in flow. Infiltration involves nonvesicant fluid entering tissue; extravasation involves a vesicant.",
+        "Phlebitis may cause warmth, redness, tenderness, or a palpable cord. Infection may cause local inflammation or systemic signs. Stop or manage the infusion according to policy and promptly report complications."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Before and during infusion"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Check the order, patency, site, solution, rate, and patient response. Reassess at intervals required by policy and clinical condition."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Complications"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Recognize infiltration, extravasation, phlebitis, infection, fluid overload, and air embolism. Intervene based on the suspected complication and facility protocol."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Patient teaching"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Tell the client to report pain, burning, swelling, wetness, or discomfort at the site rather than adjusting the line independently."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Assess IV sites for pain, swelling, redness, coolness, and leakage",
+      "definition": "Assess IV sites for pain, swelling, redness, coolness, and leakage."
+    },
+    {
+      "term": "Extravasation involves leakage of a vesicant into surrounding tissue",
+      "definition": "Extravasation involves leakage of a vesicant into surrounding tissue."
+    },
+    {
+      "term": "Teach clients to report IV-site discomfort promptly",
+      "definition": "Teach clients to report IV-site discomfort promptly."
+    }
+  ]
+}

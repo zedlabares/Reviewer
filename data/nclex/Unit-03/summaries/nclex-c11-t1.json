@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c11-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Assess weight trends, intake, swallowing ability, oral health, food access, cultural preferences, allergies, and conditions that affect nutrition.",
+        "A balanced diet provides energy and nutrients. Protein supports tissue repair; carbohydrates and fats provide energy; vitamins, minerals, and water support body functions.",
+        "For clients at risk of aspiration or malnutrition, follow prescribed diet texture and swallowing precautions, monitor intake, and collaborate with dietitians and speech-language specialists as indicated."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Assessment"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Review weight history, appetite, dietary pattern, swallowing, gastrointestinal symptoms, and relevant laboratory data. Consider barriers such as finances and access."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Nutrient roles"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Protein supports growth and repair. Carbohydrates are a major energy source. Fats provide concentrated energy and aid absorption of fat-soluble vitamins."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Safe feeding"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Position clients appropriately, follow prescribed texture and liquid consistency, allow adequate time, and monitor for coughing, choking, or wet voice."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Protein is important for tissue growth and repair",
+      "definition": "Protein is important for tissue growth and repair."
+    },
+    {
+      "term": "Assess swallowing and aspiration risk before feeding clients with dysphagia",
+      "definition": "Assess swallowing and aspiration risk before feeding clients with dysphagia."
+    },
+    {
+      "term": "Individualize nutrition teaching to health needs, culture, and access",
+      "definition": "Individualize nutrition teaching to health needs, culture, and access."
+    }
+  ]
+}

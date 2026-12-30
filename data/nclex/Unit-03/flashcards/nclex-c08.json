@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c08-t1-fc01",
+      "topic": "nclex-c08-t1",
+      "front": "What should you remember about daily weight and intake/output trends are useful indicators of fluid balance?",
+      "back": "Daily weight and intake/output trends are useful indicators of fluid balance.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc02",
+      "topic": "nclex-c08-t1",
+      "front": "What should you remember about potassium abnormalities can cause potentially serious cardiac dysrhythmias?",
+      "back": "Potassium abnormalities can cause potentially serious cardiac dysrhythmias.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc03",
+      "topic": "nclex-c08-t1",
+      "front": "What should you remember about never administer potassium chloride by iv push?",
+      "back": "Never administer potassium chloride by IV push.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc04",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Fluid balance…",
+      "back": "Fluid balance",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc05",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Daily weight, intake and output, vital signs, edema, lu…",
+      "back": "Daily weight, intake and output, vital signs, edema, lung sounds, and urine concentration help identify trends. A rapid weight change can signal fluid change.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc06",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Potassium…",
+      "back": "Potassium",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc07",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Hypokalemia can cause weakness, constipation, and dysrh…",
+      "back": "Hypokalemia can cause weakness, constipation, and dysrhythmias; hyperkalemia can cause dangerous cardiac conduction changes. Never give IV potassium by direct IV push.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc08",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Sodium and calcium…",
+      "back": "Sodium and calcium",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c08-t1-fc09",
+      "topic": "nclex-c08-t1",
+      "front": "Summarize this practice point: Sodium disturbances can alter mental status and seizure…",
+      "back": "Sodium disturbances can alter mental status and seizure risk. Calcium disturbances can affect neuromuscular excitability and cardiac function.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

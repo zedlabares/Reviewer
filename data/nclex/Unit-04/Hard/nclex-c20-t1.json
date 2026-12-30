@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c20-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c20",
+        "topic": "nclex-c20-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A client situation raises a concern related to care of a client with a tube. Which nursing response best applies safe practice?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Confirm tube placement using the approved method before use."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because confirm tube placement using the approved method before use. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c20-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c20",
+        "topic": "nclex-c20-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Complex clinical judgment: Secure tubing and provide skin or mucosal care.",
+      "answer": true,
+      "explanation": "True. Secure tubing and provide skin or mucosal care. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c20-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c20",
+        "topic": "nclex-c20-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Complex clinical judgment: Identify the key nursing concept described by this statement: Do not force a blocked tube; follow protocol and report concerns.",
+      "answer": [
+        "Do not force a blocked tube; follow protocol and report concerns"
+      ],
+      "explanation": "An acceptable response is “Do not force a blocked tube; follow protocol and report concerns.” This concept is central to care of a client with a tube."
+    },
+    {
+      "id": "nclex-c20-t1-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c20",
+        "topic": "nclex-c20-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Complex clinical judgment: List at least two important assessment or safety points related to care of a client with a tube.",
+      "answer": [
+        "Confirm tube placement using the approved method before use",
+        "Secure tubing and provide skin or mucosal care",
+        "Do not force a blocked tube; follow protocol and report concerns"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c20-t1-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c20",
+        "topic": "nclex-c20-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Complex clinical judgment: Match each nursing focus with the related concept in care of a client with a tube.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Confirm tube placement using the approved method before use"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Secure tubing and provide skin or mucosal care"
+        },
+        {
+          "left": "Safety response",
+          "right": "Do not force a blocked tube; follow protocol and report concerns"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

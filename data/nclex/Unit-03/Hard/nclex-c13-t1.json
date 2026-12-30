@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c13-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c13",
+        "topic": "nclex-c13-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A client situation raises a concern related to intravenous therapy. Which nursing response best applies safe practice?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Assess IV sites for pain, swelling, redness, coolness, and leakage."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because assess IV sites for pain, swelling, redness, coolness, and leakage. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c13-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c13",
+        "topic": "nclex-c13-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Complex clinical judgment: Extravasation involves leakage of a vesicant into surrounding tissue.",
+      "answer": true,
+      "explanation": "True. Extravasation involves leakage of a vesicant into surrounding tissue. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c13-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c13",
+        "topic": "nclex-c13-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Complex clinical judgment: Identify the key nursing concept described by this statement: Teach clients to report IV-site discomfort promptly.",
+      "answer": [
+        "Teach clients to report IV-site discomfort promptly"
+      ],
+      "explanation": "An acceptable response is “Teach clients to report IV-site discomfort promptly.” This concept is central to intravenous therapy."
+    },
+    {
+      "id": "nclex-c13-t1-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c13",
+        "topic": "nclex-c13-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Complex clinical judgment: List at least two important assessment or safety points related to intravenous therapy.",
+      "answer": [
+        "Assess IV sites for pain, swelling, redness, coolness, and leakage",
+        "Extravasation involves leakage of a vesicant into surrounding tissue",
+        "Teach clients to report IV-site discomfort promptly"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c13-t1-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c13",
+        "topic": "nclex-c13-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Complex clinical judgment: Match each nursing focus with the related concept in intravenous therapy.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Assess IV sites for pain, swelling, redness, coolness, and leakage"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Extravasation involves leakage of a vesicant into surrounding tissue"
+        },
+        {
+          "left": "Safety response",
+          "right": "Teach clients to report IV-site discomfort promptly"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

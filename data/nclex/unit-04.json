@@ -1,1 +1,122 @@
-{"schemaVersion":1,"id":"nclex-u04","title":"Unit 4: Fundamentals of Care","description":"NCLEX-RN review. Unit and chapter titles follow the Saunders outline.","chapters":[{"id":"nclex-c15","title":"15. Health and Physical Assessment of the Adult Client","description":"Saunders 7th edition, printed page 171. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c15-t1","title":"Health history","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c15-t2","title":"Physical examination techniques","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c15-t3","title":"System-by-system findings","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c16","title":"16. Provision of a Safe Environment","description":"Saunders 7th edition, printed page 192. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c16-t1","title":"Infection control and precautions","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c16-t2","title":"Falls, restraints and fire safety","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c16-t3","title":"Hazardous materials","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c17","title":"17. Calculation of Medication and Intravenous Prescriptions","description":"Saunders 7th edition, printed page 204. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c17-t1","title":"Dosage conversions","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c17-t2","title":"Oral and injectable doses","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c17-t3","title":"IV flow rates","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c18","title":"18. Perioperative Nursing Care","description":"Saunders 7th edition, printed page 215. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c18-t1","title":"Preoperative care","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c18-t2","title":"Intraoperative safety","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c18-t3","title":"Postoperative care and complications","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c19","title":"19. Positioning Clients","description":"Saunders 7th edition, printed page 230. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c19-t1","title":"Positions after procedures","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c19-t2","title":"Positions for specific conditions","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c20","title":"20. Care of a Client with a Tube","description":"Saunders 7th edition, printed page 239. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c20-t1","title":"Gastrointestinal tubes","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c20-t2","title":"Respiratory and chest tubes","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c20-t3","title":"Urinary catheters","description":"Suggested subtopic. Check it against your book."}]}]}
+{
+  "schemaVersion": 1,
+  "id": "nclex-u04",
+  "title": "Unit 4: Fundamentals of Care",
+  "description": "Original NCLEX-RN review material organized around the Saunders 7th-edition chapter outline.",
+  "chapters": [
+    {
+      "id": "nclex-c15",
+      "title": "15. Health and Physical Assessment of the Adult Client",
+      "description": "Assess systematically, distinguish expected from abnormal findings, and communicate changes.",
+      "topics": [
+        {
+          "id": "nclex-c15-t1",
+          "title": "Health and Physical Assessment of the Adult Client",
+          "description": "Assess systematically, distinguish expected from abnormal findings, and communicate changes.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c15-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c15-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c15-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c15-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c15.json"
+    },
+    {
+      "id": "nclex-c16",
+      "title": "16. Provision of a Safe Environment",
+      "description": "Reduce preventable injury through risk assessment, infection prevention, and environmental safety.",
+      "topics": [
+        {
+          "id": "nclex-c16-t1",
+          "title": "Provision of a Safe Environment",
+          "description": "Reduce preventable injury through risk assessment, infection prevention, and environmental safety.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c16-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c16-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c16-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c16-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c16.json"
+    },
+    {
+      "id": "nclex-c17",
+      "title": "17. Calculation of Medication and Intravenous Prescriptions",
+      "description": "Calculate medication doses and IV rates carefully, using units and independent checks when required.",
+      "topics": [
+        {
+          "id": "nclex-c17-t1",
+          "title": "Calculation of Medication and Intravenous Prescriptions",
+          "description": "Calculate medication doses and IV rates carefully, using units and independent checks when required.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c17-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c17-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c17-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c17-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c17.json"
+    },
+    {
+      "id": "nclex-c18",
+      "title": "18. Perioperative Nursing Care",
+      "description": "Support safe care before, during, and after surgery through preparation, monitoring, and complication prevention.",
+      "topics": [
+        {
+          "id": "nclex-c18-t1",
+          "title": "Perioperative Nursing Care",
+          "description": "Support safe care before, during, and after surgery through preparation, monitoring, and complication prevention.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c18-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c18-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c18-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c18-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c18.json"
+    },
+    {
+      "id": "nclex-c19",
+      "title": "19. Positioning Clients",
+      "description": "Use therapeutic positioning to promote ventilation, comfort, alignment, and safety while preventing complications.",
+      "topics": [
+        {
+          "id": "nclex-c19-t1",
+          "title": "Positioning Clients",
+          "description": "Use therapeutic positioning to promote ventilation, comfort, alignment, and safety while preventing complications.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c19-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c19-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c19-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c19-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c19.json"
+    },
+    {
+      "id": "nclex-c20",
+      "title": "20. Care of a Client with a Tube",
+      "description": "Maintain prescribed tube function, prevent complications, and provide safe client education.",
+      "topics": [
+        {
+          "id": "nclex-c20-t1",
+          "title": "Care of a Client with a Tube",
+          "description": "Maintain prescribed tube function, prevent complications, and provide safe client education.",
+          "summary": "data/nclex/Unit-04/summaries/nclex-c20-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-04/Easy/nclex-c20-t1.json",
+        "data/nclex/Unit-04/Normal/nclex-c20-t1.json",
+        "data/nclex/Unit-04/Hard/nclex-c20-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-04/flashcards/nclex-c20.json"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c15-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "A complete assessment combines health history, physical examination, and review of relevant records. Use a systematic approach and adapt the assessment to the client's condition.",
+        "Begin with general survey and vital signs, then use inspection, palpation, percussion, and auscultation as appropriate. Assess painful areas last when possible.",
+        "A focused assessment targets a specific concern; a comprehensive assessment establishes a broad baseline. Compare findings with the client's baseline and expected patterns.",
+        "Unexpected findings such as acute respiratory distress, new neurological deficits, severe bleeding, or altered level of consciousness require prompt action and escalation."
+      ]
+    },
+    {
+      "heading": "Assessment approach",
+      "paragraphs": [
+        "Use a consistent sequence and appropriate technique. Explain procedures, provide privacy, and compare bilateral findings when relevant."
+      ]
+    },
+    {
+      "heading": "Focused versus comprehensive",
+      "paragraphs": [
+        "Choose the assessment scope based on the clinical question, urgency, and available baseline information."
+      ]
+    },
+    {
+      "heading": "Clinical judgment",
+      "paragraphs": [
+        "Validate unexpected data, consider trends, and prioritize findings that threaten airway, breathing, circulation, or neurological function."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Inspection, palpation, percussion, and auscultation are core physical assessment techniques",
+      "definition": "Inspection, palpation, percussion, and auscultation are core physical assessment techniques."
+    },
+    {
+      "term": "A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline",
+      "definition": "A focused assessment investigates a specific problem; a comprehensive assessment establishes a broader baseline."
+    },
+    {
+      "term": "Acute deterioration requires prompt reassessment and escalation",
+      "definition": "Acute deterioration requires prompt reassessment and escalation."
+    }
+  ]
+}

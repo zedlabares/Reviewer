@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c07-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Prioritize threats to airway, breathing, circulation, acute changes, and safety. Unstable clients and unexpected findings generally require prompt RN assessment.",
+        "The RN may delegate appropriate predictable tasks to trained personnel but retains accountability for the decision to delegate, instructions, supervision, and evaluation. Assessment, nursing judgment, and evaluation are not delegated.",
+        "During emergencies, activate the facility response system, assess immediate threats, use clear closed-loop communication, and follow the established disaster or emergency plan."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Prioritization"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Address immediate threats first: airway compromise, severe breathing difficulty, signs of shock, acute neurological change, and uncontrolled bleeding."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Delegation"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Match the task to the client's stability, task predictability, worker competence, and local policy. Give clear directions and specify what findings must be reported."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Emergency leadership"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Use the chain of command when concerns are unresolved. In emergencies, communicate roles, reassess frequently, and document actions after immediate threats are managed."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Do not delegate nursing assessment, clinical judgment, or evaluation",
+      "definition": "Do not delegate nursing assessment, clinical judgment, or evaluation."
+    },
+    {
+      "term": "Delegate predictable tasks for stable clients to competent personnel within policy",
+      "definition": "Delegate predictable tasks for stable clients to competent personnel within policy."
+    },
+    {
+      "term": "Prioritize immediate threats to life and report significant changes promptly",
+      "definition": "Prioritize immediate threats to life and report significant changes promptly."
+    }
+  ]
+}

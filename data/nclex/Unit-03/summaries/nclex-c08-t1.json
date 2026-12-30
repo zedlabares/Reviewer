@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c08-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Fluid volume deficit may cause weight loss, tachycardia, hypotension, dry mucous membranes, reduced urine output, and concentrated urine. Fluid excess may cause weight gain, edema, crackles, jugular venous distention, and increased blood pressure.",
+        "Potassium affects cardiac and neuromuscular function. Low or high potassium can cause weakness and dysrhythmias; interpret laboratory values with symptoms, renal function, and ECG findings.",
+        "Sodium and calcium imbalances can affect neurological and muscular function. Monitor mental status, seizure risk, muscle tone, and relevant laboratory trends."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Fluid balance"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Daily weight, intake and output, vital signs, edema, lung sounds, and urine concentration help identify trends. A rapid weight change can signal fluid change."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Potassium"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Hypokalemia can cause weakness, constipation, and dysrhythmias; hyperkalemia can cause dangerous cardiac conduction changes. Never give IV potassium by direct IV push."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Sodium and calcium"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Sodium disturbances can alter mental status and seizure risk. Calcium disturbances can affect neuromuscular excitability and cardiac function."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Daily weight and intake/output trends are useful indicators of fluid balance",
+      "definition": "Daily weight and intake/output trends are useful indicators of fluid balance."
+    },
+    {
+      "term": "Potassium abnormalities can cause potentially serious cardiac dysrhythmias",
+      "definition": "Potassium abnormalities can cause potentially serious cardiac dysrhythmias."
+    },
+    {
+      "term": "Never administer potassium chloride by IV push",
+      "definition": "Never administer potassium chloride by IV push."
+    }
+  ]
+}

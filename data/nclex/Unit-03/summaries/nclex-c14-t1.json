@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c14-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Before transfusion, verify the prescription, consent, patient identity, blood product, compatibility information, and required baseline assessment according to policy. Use the required independent checks.",
+        "Use appropriate blood administration equipment and compatible IV solution according to policy. Begin and monitor the transfusion as directed, remaining alert for early reaction symptoms.",
+        "If a reaction is suspected, stop the transfusion, maintain IV access with compatible solution using new tubing as policy directs, assess the client, notify the provider and blood bank, and follow the reaction protocol. Do not restart the unit unless specifically authorized by policy."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Pre-transfusion checks"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Confirm identity using required identifiers and match the product information exactly. Obtain baseline vital signs and explain symptoms to report."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Monitoring"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Observe closely at the start and at required intervals. Watch for fever, chills, rash, dyspnea, chest or back pain, hypotension, and anxiety."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Suspected reaction"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Stop the blood product immediately, maintain access with compatible fluid per protocol, assess, notify the appropriate team, and send required specimens or product per policy."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Verify patient identity and blood product details before starting",
+      "definition": "Verify patient identity and blood product details before starting."
+    },
+    {
+      "term": "Monitor closely for fever, chills, rash, dyspnea, pain, or hypotension",
+      "definition": "Monitor closely for fever, chills, rash, dyspnea, pain, or hypotension."
+    },
+    {
+      "term": "Stop the transfusion immediately if a reaction is suspected and follow protocol",
+      "definition": "Stop the transfusion immediately if a reaction is suspected and follow protocol."
+    }
+  ]
+}

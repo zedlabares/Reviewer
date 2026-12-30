@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c14-t1-fc01",
+      "topic": "nclex-c14-t1",
+      "front": "What should you remember about verify patient identity and blood product details before starting?",
+      "back": "Verify patient identity and blood product details before starting.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc02",
+      "topic": "nclex-c14-t1",
+      "front": "What should you remember about monitor closely for fever, chills, rash, dyspnea, pain, or hypotension?",
+      "back": "Monitor closely for fever, chills, rash, dyspnea, pain, or hypotension.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc03",
+      "topic": "nclex-c14-t1",
+      "front": "What should you remember about stop the transfusion immediately if a reaction is suspected and follow protocol?",
+      "back": "Stop the transfusion immediately if a reaction is suspected and follow protocol.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc04",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Pre-transfusion checks…",
+      "back": "Pre-transfusion checks",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc05",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Confirm identity using required identifiers and match t…",
+      "back": "Confirm identity using required identifiers and match the product information exactly. Obtain baseline vital signs and explain symptoms to report.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc06",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Monitoring…",
+      "back": "Monitoring",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc07",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Observe closely at the start and at required intervals.…",
+      "back": "Observe closely at the start and at required intervals. Watch for fever, chills, rash, dyspnea, chest or back pain, hypotension, and anxiety.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc08",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Suspected reaction…",
+      "back": "Suspected reaction",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c14-t1-fc09",
+      "topic": "nclex-c14-t1",
+      "front": "Summarize this practice point: Stop the blood product immediately, maintain access wit…",
+      "back": "Stop the blood product immediately, maintain access with compatible fluid per protocol, assess, notify the appropriate team, and send required specimens or product per policy.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

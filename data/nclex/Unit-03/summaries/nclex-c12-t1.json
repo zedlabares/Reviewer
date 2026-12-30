@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c12-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Parenteral nutrition provides nutrients through the bloodstream when gastrointestinal intake or absorption is inadequate. The prescribed solution may contain dextrose, amino acids, lipids, electrolytes, vitamins, and trace elements.",
+        "Use strict aseptic technique and the prescribed vascular access. Verify the solution and rate according to policy; use an infusion pump and avoid abrupt interruption of high-dextrose infusions.",
+        "Monitor blood glucose, fluid balance, electrolytes, weight, catheter site, and signs of infection. Report fever, chills, line changes, respiratory symptoms, or unexpected metabolic findings."
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Administration safety"
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Verify the order, solution, patient, access, and pump settings. Follow central-line care and tubing-change policies."
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Monitoring"
+      ]
+    },
+    {
+      "heading": "Assessment and planning",
+      "paragraphs": [
+        "Track glucose, electrolytes, intake/output, daily weight, and catheter site. Watch for infection, hyperglycemia, fluid overload, and metabolic complications."
+      ]
+    },
+    {
+      "heading": "Clinical application",
+      "paragraphs": [
+        "Interruption and complications"
+      ]
+    },
+    {
+      "heading": "Safety points",
+      "paragraphs": [
+        "Do not independently change the prescribed rate. If the infusion is interrupted, follow protocol and notify the responsible clinician because abrupt changes can affect blood glucose."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Parenteral nutrition requires careful glucose, electrolyte, and fluid monitoring",
+      "definition": "Parenteral nutrition requires careful glucose, electrolyte, and fluid monitoring."
+    },
+    {
+      "term": "Use aseptic technique and follow central-line policies",
+      "definition": "Use aseptic technique and follow central-line policies."
+    },
+    {
+      "term": "Watch for catheter infection and fluid overload",
+      "definition": "Watch for catheter infection and fluid overload."
+    }
+  ]
+}

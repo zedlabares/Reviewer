@@ -1,1 +1,65 @@
-{"schemaVersion":1,"id":"nclex-u02","title":"Unit 2: Professional Standards in Nursing","description":"NCLEX-RN review. Unit and chapter titles follow the Saunders outline.","chapters":[{"id":"nclex-c05","title":"5. Cultural Awareness and Health Practices","description":"Saunders 7th edition, printed page 32. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c05-t1","title":"Culturally responsive care","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c05-t2","title":"Health practices and beliefs","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c05-t3","title":"Communication and interpreters","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c06","title":"6. Ethical and Legal Issues","description":"Saunders 7th edition, printed page 44. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c06-t1","title":"Ethical principles","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c06-t2","title":"Informed consent and client rights","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c06-t3","title":"Legal liability and documentation","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c07","title":"7. Prioritizing Client Care: Leadership, Delegation, and Emergency Response Planning","description":"Saunders 7th edition, printed page 59. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c07-t1","title":"Prioritization","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c07-t2","title":"Delegation and supervision","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c07-t3","title":"Leadership and management","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c07-t4","title":"Disaster and triage","description":"Suggested subtopic. Check it against your book."}]}]}
+{
+  "schemaVersion": 1,
+  "id": "nclex-u02",
+  "title": "Unit 2: Professional Standards in Nursing",
+  "description": "Original NCLEX-RN review material organized around the Saunders 7th-edition chapter outline.",
+  "chapters": [
+    {
+      "id": "nclex-c05",
+      "title": "5. Cultural Awareness and Health Practices",
+      "description": "Deliver culturally responsive care while avoiding assumptions about an individual based on group identity.",
+      "topics": [
+        {
+          "id": "nclex-c05-t1",
+          "title": "Cultural Awareness and Health Practices",
+          "description": "Deliver culturally responsive care while avoiding assumptions about an individual based on group identity.",
+          "summary": "data/nclex/Unit-02/summaries/nclex-c05-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-02/Easy/nclex-c05-t1.json",
+        "data/nclex/Unit-02/Normal/nclex-c05-t1.json",
+        "data/nclex/Unit-02/Hard/nclex-c05-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-02/flashcards/nclex-c05.json"
+    },
+    {
+      "id": "nclex-c06",
+      "title": "6. Ethical and Legal Issues",
+      "description": "Apply ethical principles, protect client rights, and recognize legal responsibilities in nursing practice.",
+      "topics": [
+        {
+          "id": "nclex-c06-t1",
+          "title": "Ethical and Legal Issues",
+          "description": "Apply ethical principles, protect client rights, and recognize legal responsibilities in nursing practice.",
+          "summary": "data/nclex/Unit-02/summaries/nclex-c06-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-02/Easy/nclex-c06-t1.json",
+        "data/nclex/Unit-02/Normal/nclex-c06-t1.json",
+        "data/nclex/Unit-02/Hard/nclex-c06-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-02/flashcards/nclex-c06.json"
+    },
+    {
+      "id": "nclex-c07",
+      "title": "7. Prioritizing Client Care: Leadership, Delegation, and Emergency Response Planning",
+      "description": "Prioritize care by urgency and safely delegate tasks within role, competence, and policy.",
+      "topics": [
+        {
+          "id": "nclex-c07-t1",
+          "title": "Prioritizing Client Care: Leadership, Delegation, and Emergency Response Planning",
+          "description": "Prioritize care by urgency and safely delegate tasks within role, competence, and policy.",
+          "summary": "data/nclex/Unit-02/summaries/nclex-c07-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-02/Easy/nclex-c07-t1.json",
+        "data/nclex/Unit-02/Normal/nclex-c07-t1.json",
+        "data/nclex/Unit-02/Hard/nclex-c07-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-02/flashcards/nclex-c07.json"
+    }
+  ]
+}

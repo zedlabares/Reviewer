@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c18-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Perioperative nursing includes preoperative preparation, intraoperative safety, and postoperative recovery. Care is guided by the procedure, anesthesia, client risks, and facility protocols.",
+        "Preoperative care includes confirming identity, procedure and site, consent status, allergies, relevant history, baseline data, and completion of prescribed preparation.",
+        "Intraoperative safety includes maintaining asepsis, correct positioning, counts of instruments and materials, specimen handling, and communication among the surgical team.",
+        "Postoperative priorities include airway and breathing, circulation, level of consciousness, pain, wound and drain assessment, temperature, and early recognition of complications."
+      ]
+    },
+    {
+      "heading": "Preoperative phase",
+      "paragraphs": [
+        "Verify required documentation and preparation. The provider performing the procedure obtains informed consent; the nurse verifies completion and raises concerns."
+      ]
+    },
+    {
+      "heading": "Intraoperative phase",
+      "paragraphs": [
+        "Protect the client from positioning injury, infection, retained items, and environmental hazards. Follow the surgical safety checklist and team communication."
+      ]
+    },
+    {
+      "heading": "Postoperative phase",
+      "paragraphs": [
+        "Assess airway and respiratory status first, then circulation, consciousness, pain, wound, drains, and other procedure-specific risks."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Verify identity, procedure, site, allergies, and consent status before surgery",
+      "definition": "Verify identity, procedure, site, allergies, and consent status before surgery."
+    },
+    {
+      "term": "Maintain aseptic technique and protect the client from positioning injury",
+      "definition": "Maintain aseptic technique and protect the client from positioning injury."
+    },
+    {
+      "term": "After surgery, assess airway and breathing as immediate priorities",
+      "definition": "After surgery, assess airway and breathing as immediate priorities."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c19-t1-mq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c19",
+        "topic": "nclex-c19-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A nurse is reviewing positioning clients with a client. Which action is most appropriate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Maintain body alignment and protect bony prominences."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because maintain body alignment and protect bony prominences. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c19-t1-mq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c19",
+        "topic": "nclex-c19-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Clinical application: Follow procedure-specific positioning restrictions.",
+      "answer": true,
+      "explanation": "True. Follow procedure-specific positioning restrictions. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c19-t1-mq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c19",
+        "topic": "nclex-c19-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Clinical application: Identify the key nursing concept described by this statement: Reassess skin, circulation, breathing, and comfort after repositioning.",
+      "answer": [
+        "Reassess skin, circulation, breathing, and comfort after repositioning"
+      ],
+      "explanation": "An acceptable response is “Reassess skin, circulation, breathing, and comfort after repositioning.” This concept is central to positioning clients."
+    },
+    {
+      "id": "nclex-c19-t1-mq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c19",
+        "topic": "nclex-c19-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Clinical application: List at least two important assessment or safety points related to positioning clients.",
+      "answer": [
+        "Maintain body alignment and protect bony prominences",
+        "Follow procedure-specific positioning restrictions",
+        "Reassess skin, circulation, breathing, and comfort after repositioning"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c19-t1-mq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u04",
+        "chapter": "nclex-c19",
+        "topic": "nclex-c19-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Clinical application: Match each nursing focus with the related concept in positioning clients.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Maintain body alignment and protect bony prominences"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Follow procedure-specific positioning restrictions"
+        },
+        {
+          "left": "Safety response",
+          "right": "Reassess skin, circulation, breathing, and comfort after repositioning"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

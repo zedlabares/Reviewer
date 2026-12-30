@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c20-t1-fc01",
+      "topic": "nclex-c20-t1",
+      "front": "What should you remember about confirm tube placement using the approved method before use?",
+      "back": "Confirm tube placement using the approved method before use.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c20-t1-fc02",
+      "topic": "nclex-c20-t1",
+      "front": "What should you remember about secure tubing and provide skin or mucosal care?",
+      "back": "Secure tubing and provide skin or mucosal care.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c20-t1-fc03",
+      "topic": "nclex-c20-t1",
+      "front": "What should you remember about do not force a blocked tube; follow protocol and report concerns?",
+      "back": "Do not force a blocked tube; follow protocol and report concerns.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c20-t1-fc04",
+      "topic": "nclex-c20-t1",
+      "front": "Summarize: Before use.",
+      "back": "Confirm the device and placement using the method required by policy. Check the order and assess for contraindications or signs of displacement.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c20-t1-fc05",
+      "topic": "nclex-c20-t1",
+      "front": "Summarize: Routine care.",
+      "back": "Secure tubing, maintain prescribed patency measures, measure output when required, and protect surrounding skin and mucosa.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c20-t1-fc06",
+      "topic": "nclex-c20-t1",
+      "front": "Summarize: Complication response.",
+      "back": "Recognize blockage, displacement, leakage, infection, aspiration, or bleeding. Do not force a blocked tube; follow protocol and notify the appropriate clinician.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

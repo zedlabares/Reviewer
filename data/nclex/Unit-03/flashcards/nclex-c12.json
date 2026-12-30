@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c12-t1-fc01",
+      "topic": "nclex-c12-t1",
+      "front": "What should you remember about parenteral nutrition requires careful glucose, electrolyte, and fluid monitoring?",
+      "back": "Parenteral nutrition requires careful glucose, electrolyte, and fluid monitoring.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc02",
+      "topic": "nclex-c12-t1",
+      "front": "What should you remember about use aseptic technique and follow central-line policies?",
+      "back": "Use aseptic technique and follow central-line policies.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc03",
+      "topic": "nclex-c12-t1",
+      "front": "What should you remember about watch for catheter infection and fluid overload?",
+      "back": "Watch for catheter infection and fluid overload.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc04",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Administration safety…",
+      "back": "Administration safety",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc05",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Verify the order, solution, patient, access, and pump s…",
+      "back": "Verify the order, solution, patient, access, and pump settings. Follow central-line care and tubing-change policies.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc06",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Monitoring…",
+      "back": "Monitoring",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc07",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Track glucose, electrolytes, intake/output, daily weigh…",
+      "back": "Track glucose, electrolytes, intake/output, daily weight, and catheter site. Watch for infection, hyperglycemia, fluid overload, and metabolic complications.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc08",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Interruption and complications…",
+      "back": "Interruption and complications",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c12-t1-fc09",
+      "topic": "nclex-c12-t1",
+      "front": "Summarize this practice point: Do not independently change the prescribed rate. If the…",
+      "back": "Do not independently change the prescribed rate. If the infusion is interrupted, follow protocol and notify the responsible clinician because abrupt changes can affect blood glucose.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}

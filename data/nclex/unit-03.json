@@ -1,1 +1,141 @@
-{"schemaVersion":1,"id":"nclex-u03","title":"Unit 3: Nursing Sciences","description":"NCLEX-RN review. Unit and chapter titles follow the Saunders outline.","chapters":[{"id":"nclex-c08","title":"8. Fluids and Electrolytes","description":"Saunders 7th edition, printed page 78. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c08-t1","title":"Fluid volume imbalances","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c08-t2","title":"Sodium and potassium","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c08-t3","title":"Calcium, magnesium and phosphorus","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c09","title":"9. Acid-Base Balance","description":"Saunders 7th edition, printed page 97. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c09-t1","title":"Blood gas interpretation","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c09-t2","title":"Acidosis","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c09-t3","title":"Alkalosis","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c10","title":"10. Vital Signs and Laboratory Reference Intervals","description":"Saunders 7th edition, printed page 108. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c10-t1","title":"Vital signs","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c10-t2","title":"Common laboratory values","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c10-t3","title":"Critical results and nursing actions","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c11","title":"11. Nutrition","description":"Saunders 7th edition, printed page 124. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c11-t1","title":"Nutrients and balanced diet","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c11-t2","title":"Therapeutic diets","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c12","title":"12. Parenteral Nutrition","description":"Saunders 7th edition, printed page 134. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c12-t1","title":"Indications and access","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c12-t2","title":"Monitoring and complications","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c13","title":"13. Intravenous Therapy","description":"Saunders 7th edition, printed page 144. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c13-t1","title":"Solutions and tonicity","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c13-t2","title":"Devices and site care","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c13-t3","title":"IV complications","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c14","title":"14. Administration of Blood Products","description":"Saunders 7th edition, printed page 158. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c14-t1","title":"Blood components and compatibility","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c14-t2","title":"Administration safety","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c14-t3","title":"Transfusion reactions","description":"Suggested subtopic. Check it against your book."}]}]}
+{
+  "schemaVersion": 1,
+  "id": "nclex-u03",
+  "title": "Unit 3: Nursing Sciences",
+  "description": "Original NCLEX-RN review material organized around the Saunders 7th-edition chapter outline.",
+  "chapters": [
+    {
+      "id": "nclex-c08",
+      "title": "8. Fluids and Electrolytes",
+      "description": "Recognize fluid-volume changes and common electrolyte disturbances through assessment and trends.",
+      "topics": [
+        {
+          "id": "nclex-c08-t1",
+          "title": "Fluids and Electrolytes",
+          "description": "Recognize fluid-volume changes and common electrolyte disturbances through assessment and trends.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c08-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c08-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c08-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c08-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c08.json"
+    },
+    {
+      "id": "nclex-c09",
+      "title": "9. Acid-Base Balance",
+      "description": "Interpret acid-base patterns by evaluating pH, carbon dioxide, and bicarbonate together.",
+      "topics": [
+        {
+          "id": "nclex-c09-t1",
+          "title": "Acid-Base Balance",
+          "description": "Interpret acid-base patterns by evaluating pH, carbon dioxide, and bicarbonate together.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c09-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c09-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c09-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c09-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c09.json"
+    },
+    {
+      "id": "nclex-c10",
+      "title": "10. Vital Signs and Laboratory Reference Intervals",
+      "description": "Use vital signs and laboratory results as assessment data, interpreting trends and clinical context.",
+      "topics": [
+        {
+          "id": "nclex-c10-t1",
+          "title": "Vital Signs and Laboratory Reference Intervals",
+          "description": "Use vital signs and laboratory results as assessment data, interpreting trends and clinical context.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c10-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c10-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c10-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c10-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c10.json"
+    },
+    {
+      "id": "nclex-c11",
+      "title": "11. Nutrition",
+      "description": "Assess nutritional needs and plan safe, individualized nutrition support.",
+      "topics": [
+        {
+          "id": "nclex-c11-t1",
+          "title": "Nutrition",
+          "description": "Assess nutritional needs and plan safe, individualized nutrition support.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c11-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c11-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c11-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c11-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c11.json"
+    },
+    {
+      "id": "nclex-c12",
+      "title": "12. Parenteral Nutrition",
+      "description": "Provide safe care for clients receiving nutrition intravenously and monitor for complications.",
+      "topics": [
+        {
+          "id": "nclex-c12-t1",
+          "title": "Parenteral Nutrition",
+          "description": "Provide safe care for clients receiving nutrition intravenously and monitor for complications.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c12-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c12-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c12-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c12-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c12.json"
+    },
+    {
+      "id": "nclex-c13",
+      "title": "13. Intravenous Therapy",
+      "description": "Maintain IV access safely, administer prescribed fluids, and recognize complications early.",
+      "topics": [
+        {
+          "id": "nclex-c13-t1",
+          "title": "Intravenous Therapy",
+          "description": "Maintain IV access safely, administer prescribed fluids, and recognize complications early.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c13-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c13-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c13-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c13-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c13.json"
+    },
+    {
+      "id": "nclex-c14",
+      "title": "14. Administration of Blood Products",
+      "description": "Administer blood components safely and recognize transfusion reactions immediately.",
+      "topics": [
+        {
+          "id": "nclex-c14-t1",
+          "title": "Administration of Blood Products",
+          "description": "Administer blood components safely and recognize transfusion reactions immediately.",
+          "summary": "data/nclex/Unit-03/summaries/nclex-c14-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-03/Easy/nclex-c14-t1.json",
+        "data/nclex/Unit-03/Normal/nclex-c14-t1.json",
+        "data/nclex/Unit-03/Hard/nclex-c14-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-03/flashcards/nclex-c14.json"
+    }
+  ]
+}

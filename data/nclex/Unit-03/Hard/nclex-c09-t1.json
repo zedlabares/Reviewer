@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c09-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c09",
+        "topic": "nclex-c09-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "A client situation raises a concern related to acid-base balance. Which nursing response best applies safe practice?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "PaCO2 is the respiratory component; bicarbonate is the metabolic component."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because paCO2 is the respiratory component; bicarbonate is the metabolic component. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c09-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c09",
+        "topic": "nclex-c09-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Complex clinical judgment: Hypoventilation can cause CO2 retention and respiratory acidosis.",
+      "answer": true,
+      "explanation": "True. Hypoventilation can cause CO2 retention and respiratory acidosis. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c09-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c09",
+        "topic": "nclex-c09-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Complex clinical judgment: Identify the key nursing concept described by this statement: Interpret ABGs with the patient's symptoms and clinical context.",
+      "answer": [
+        "Interpret ABGs with the patient's symptoms and clinical context"
+      ],
+      "explanation": "An acceptable response is “Interpret ABGs with the patient's symptoms and clinical context.” This concept is central to acid-base balance."
+    },
+    {
+      "id": "nclex-c09-t1-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c09",
+        "topic": "nclex-c09-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Complex clinical judgment: List at least two important assessment or safety points related to acid-base balance.",
+      "answer": [
+        "PaCO2 is the respiratory component; bicarbonate is the metabolic component",
+        "Hypoventilation can cause CO2 retention and respiratory acidosis",
+        "Interpret ABGs with the patient's symptoms and clinical context"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c09-t1-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c09",
+        "topic": "nclex-c09-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Complex clinical judgment: Match each nursing focus with the related concept in acid-base balance.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "PaCO2 is the respiratory component; bicarbonate is the metabolic component"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Hypoventilation can cause CO2 retention and respiratory acidosis"
+        },
+        {
+          "left": "Safety response",
+          "right": "Interpret ABGs with the patient's symptoms and clinical context"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c19-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+  },
+  "sections": [
+    {
+      "heading": "Core concepts",
+      "paragraphs": [
+        "Positioning supports physiological function and reduces risks associated with immobility. Select a position based on the client's condition, procedure, comfort, and restrictions.",
+        "Use alignment and support devices to maintain neutral body position and reduce pressure on bony prominences. Reposition according to the care plan and skin-risk assessment.",
+        "Head-of-bed elevation may support breathing and reduce aspiration risk when appropriate. Follow procedure-specific restrictions, such as prescribed limits after invasive vascular procedures.",
+        "Assess skin, circulation, sensation, respiratory effort, and comfort after repositioning. Use safe handling techniques and sufficient staff or equipment for transfers."
+      ]
+    },
+    {
+      "heading": "Therapeutic alignment",
+      "paragraphs": [
+        "Support joints and maintain neutral alignment. Avoid prolonged pressure and protect vulnerable areas."
+      ]
+    },
+    {
+      "heading": "Position selection",
+      "paragraphs": [
+        "Choose positions based on respiratory, neurological, surgical, and mobility needs. Follow provider orders and post-procedure restrictions."
+      ]
+    },
+    {
+      "heading": "Reassessment",
+      "paragraphs": [
+        "After positioning, reassess breathing, circulation, skin, comfort, and alignment. Document tolerance and response."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Maintain body alignment and protect bony prominences",
+      "definition": "Maintain body alignment and protect bony prominences."
+    },
+    {
+      "term": "Follow procedure-specific positioning restrictions",
+      "definition": "Follow procedure-specific positioning restrictions."
+    },
+    {
+      "term": "Reassess skin, circulation, breathing, and comfort after repositioning",
+      "definition": "Reassess skin, circulation, breathing, and comfort after repositioning."
+    }
+  ]
+}

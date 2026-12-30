@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c08-t1-eq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c08",
+        "topic": "nclex-c08-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "multiple-choice",
+      "question": "Which statement best describes fluids and electrolytes?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Daily weight and intake/output trends are useful indicators of fluid balance."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the client's assessment and use the same plan for everyone."
+        },
+        {
+          "id": "c",
+          "text": "Delay action until the next routine review, even when a safety concern is present."
+        },
+        {
+          "id": "d",
+          "text": "Make assumptions without confirming the client's needs or current findings."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A potential safety concern requires timely action.",
+        "d": "Nursing decisions should be based on assessment rather than assumptions."
+      },
+      "explanation": "Option A is the best response because daily weight and intake/output trends are useful indicators of fluid balance. The other options conflict with safe nursing practice."
+    },
+    {
+      "id": "nclex-c08-t1-eq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c08",
+        "topic": "nclex-c08-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "true-false",
+      "question": "Recall check: Potassium abnormalities can cause potentially serious cardiac dysrhythmias.",
+      "answer": true,
+      "explanation": "True. Potassium abnormalities can cause potentially serious cardiac dysrhythmias. This is consistent with safe nursing practice."
+    },
+    {
+      "id": "nclex-c08-t1-eq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c08",
+        "topic": "nclex-c08-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "identification",
+      "question": "Recall check: Identify the key nursing concept described by this statement: Never administer potassium chloride by IV push.",
+      "answer": [
+        "Never administer potassium chloride by IV push"
+      ],
+      "explanation": "An acceptable response is “Never administer potassium chloride by IV push.” This concept is central to fluids and electrolytes."
+    },
+    {
+      "id": "nclex-c08-t1-eq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c08",
+        "topic": "nclex-c08-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "enumeration",
+      "question": "Recall check: List at least two important assessment or safety points related to fluids and electrolytes.",
+      "answer": [
+        "Daily weight and intake/output trends are useful indicators of fluid balance",
+        "Potassium abnormalities can cause potentially serious cardiac dysrhythmias",
+        "Never administer potassium chloride by IV push"
+      ],
+      "explanation": "All listed points are relevant. Full credit requires all accepted points because this reviewer uses all-or-nothing scoring for enumeration."
+    },
+    {
+      "id": "nclex-c08-t1-eq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u03",
+        "chapter": "nclex-c08",
+        "topic": "nclex-c08-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft",
+      "type": "matching",
+      "question": "Recall check: Match each nursing focus with the related concept in fluids and electrolytes.",
+      "pairs": [
+        {
+          "left": "Core principle",
+          "right": "Daily weight and intake/output trends are useful indicators of fluid balance"
+        },
+        {
+          "left": "Assessment focus",
+          "right": "Potassium abnormalities can cause potentially serious cardiac dysrhythmias"
+        },
+        {
+          "left": "Safety response",
+          "right": "Never administer potassium chloride by IV push"
+        }
+      ],
+      "explanation": "Each pair links a nursing focus with a relevant concept from this topic. All pairs must be correct for full credit."
+    }
+  ]
+}

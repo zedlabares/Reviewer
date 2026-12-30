@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c19-t1-fc01",
+      "topic": "nclex-c19-t1",
+      "front": "What should you remember about maintain body alignment and protect bony prominences?",
+      "back": "Maintain body alignment and protect bony prominences.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c19-t1-fc02",
+      "topic": "nclex-c19-t1",
+      "front": "What should you remember about follow procedure-specific positioning restrictions?",
+      "back": "Follow procedure-specific positioning restrictions.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c19-t1-fc03",
+      "topic": "nclex-c19-t1",
+      "front": "What should you remember about reassess skin, circulation, breathing, and comfort after repositioning?",
+      "back": "Reassess skin, circulation, breathing, and comfort after repositioning.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c19-t1-fc04",
+      "topic": "nclex-c19-t1",
+      "front": "Summarize: Therapeutic alignment.",
+      "back": "Support joints and maintain neutral alignment. Avoid prolonged pressure and protect vulnerable areas.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c19-t1-fc05",
+      "topic": "nclex-c19-t1",
+      "front": "Summarize: Position selection.",
+      "back": "Choose positions based on respiratory, neurological, surgical, and mobility needs. Follow provider orders and post-procedure restrictions.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c19-t1-fc06",
+      "topic": "nclex-c19-t1",
+      "front": "Summarize: Reassessment.",
+      "back": "After positioning, reassess breathing, circulation, skin, comfort, and alignment. Document tolerance and response.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook; confirm current clinical procedures and exam policies with authoritative guidance."
+      },
+      "status": "draft"
+    }
+  ]
+}
