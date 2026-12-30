@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c30-t3-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u06",
+        "chapter": "nclex-c30",
+        "topic": "nclex-c30-t3",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "multiple-choice",
+      "question": "A client being treated in relation to perinatal mood disorders develops an unexpected change. Which response best demonstrates clinical judgment? (Chapter 30 practice scenario).",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Reassess, compare findings with the baseline, intervene for immediate threats, and escalate promptly."
+        },
+        {
+          "id": "b",
+          "text": "Continue the existing plan without reassessment."
+        },
+        {
+          "id": "c",
+          "text": "Wait for the next scheduled round despite signs of deterioration."
+        },
+        {
+          "id": "d",
+          "text": "Focus on completing documentation before addressing the change."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Care must be individualized and based on assessment.",
+        "c": "A new or worsening concern requires timely assessment and action.",
+        "d": "Documentation must accurately reflect care actually provided."
+      },
+      "explanation": "The correct response reflects safe nursing practice: assess the client, use individualized findings, and respond to changes in condition."
+    },
+    {
+      "id": "nclex-c30-t3-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u06",
+        "chapter": "nclex-c30",
+        "topic": "nclex-c30-t3",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "true-false",
+      "question": "Clinical judgment: The nurse should use current assessment findings and the client’s response to evaluate care related to perinatal mood disorders. (Chapter 30 practice scenario).",
+      "answer": true,
+      "explanation": "True. Ongoing assessment and evaluation help determine whether the plan remains safe and effective."
+    },
+    {
+      "id": "nclex-c30-t3-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u06",
+        "chapter": "nclex-c30",
+        "topic": "nclex-c30-t3",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "identification",
+      "question": "Clinical judgment: What is the nursing process step in which the nurse collects and verifies relevant client information when caring for a client in relation to perinatal mood disorders? (Chapter 30 practice scenario).",
+      "answer": [
+        "Assessment",
+        "Assessing"
+      ],
+      "explanation": "Assessment is the collection and validation of relevant subjective and objective client data."
+    },
+    {
+      "id": "nclex-c30-t3-hq04",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u06",
+        "chapter": "nclex-c30",
+        "topic": "nclex-c30-t3",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "enumeration",
+      "question": "Clinical judgment: List three general safety checks the nurse should apply when providing care related to perinatal mood disorders. (Chapter 30 practice scenario).",
+      "answer": [
+        "Verify the client’s identity using approved identifiers",
+        "Assess the client and relevant baseline findings",
+        "Evaluate the client’s response and report significant changes"
+      ],
+      "explanation": "All three safety checks are required for full credit: identify correctly, assess before acting, and evaluate/report changes."
+    },
+    {
+      "id": "nclex-c30-t3-hq05",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u06",
+        "chapter": "nclex-c30",
+        "topic": "nclex-c30-t3",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material written for this reviewer and aligned to the chapter topic in Saunders Comprehensive Review for the NCLEX-RN Examination, 7th edition. Not copied from the textbook. Verify clinical decisions against current institutional policy and authoritative guidance."
+      },
+      "status": "published",
+      "type": "matching",
+      "question": "Clinical judgment: Match each nursing action with its purpose while managing care related to perinatal mood disorders. (Chapter 30 practice scenario).",
+      "pairs": [
+        {
+          "left": "Assessment",
+          "right": "Collect and validate client information"
+        },
+        {
+          "left": "Planning",
+          "right": "Set measurable, individualized goals"
+        },
+        {
+          "left": "Evaluation",
+          "right": "Determine the client’s response to care"
+        }
+      ],
+      "explanation": "The nursing process links assessment, planning, and evaluation; all pairs must be correct for full credit."
+    }
+  ]
+}
