@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c01-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Purpose and scope",
+      "paragraphs": [
+        "The NCLEX-RN is a licensure examination used to assess whether a candidate demonstrates the nursing knowledge and judgment needed for safe entry-level practice. It is not a school subject test or a measure of memorized facts alone.",
+        "The test plan organizes content around client needs and integrated nursing processes. Use the current official test plan for exact categories, percentages, and policy details because these can change."
+      ],
+      "bullets": [
+        "Review broad client-needs areas, not isolated disease facts.",
+        "Connect assessment, analysis, planning, implementation, and evaluation to clinical scenarios."
+      ]
+    },
+    {
+      "heading": "Computerized adaptive testing",
+      "paragraphs": [
+        "In computerized adaptive testing, the computer selects subsequent items based partly on the candidate’s estimated ability and the responses already submitted. The exam is not simply a fixed sequence in which every candidate receives the same items.",
+        "A candidate should answer each item carefully and independently. Do not try to predict the scoring algorithm or infer pass/fail status from perceived question difficulty."
+      ],
+      "bullets": [
+        "Read the complete item before answering.",
+        "Do not leave an item unanswered when the testing interface requires a response to continue."
+      ]
+    },
+    {
+      "heading": "Preparing with the test plan",
+      "paragraphs": [
+        "Use the official test plan as a map for organizing study. Compare it with personal strengths and gaps, then allocate more review time to weak areas while maintaining broad coverage.",
+        "Practice questions are most useful when the rationale is reviewed, including why distractors are unsafe or less appropriate."
+      ],
+      "bullets": [
+        "Check the current NCSBN test plan and candidate bulletin.",
+        "Track missed concepts and revisit them using active recall."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "client needs",
+      "definition": "A key concept to understand when reviewing exam format and test plan."
+    },
+    {
+      "term": "integrated processes",
+      "definition": "A key concept to understand when reviewing exam format and test plan."
+    },
+    {
+      "term": "computerized adaptive testing",
+      "definition": "A key concept to understand when reviewing exam format and test plan."
+    }
+  ]
+}

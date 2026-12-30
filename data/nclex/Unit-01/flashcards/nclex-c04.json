@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c04-t1-fc01",
+      "topic": "nclex-c04-t1",
+      "front": "What is the central idea of reading the question?",
+      "back": "A clinical question contains a situation or event, a specific query, and response options. First determine what is happening to the client; then identify exactly what the question asks you to decide.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t1-fc02",
+      "topic": "nclex-c04-t1",
+      "front": "Name one practical study or clinical reasoning point for reading the question.",
+      "back": "Underline or mentally flag the key task word.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t1-fc03",
+      "topic": "nclex-c04-t1",
+      "front": "What should you avoid when reviewing reading the question?",
+      "back": "Read the entire stem and every option. Consider abnormal findings, timing, client risk, and the stated setting. Avoid selecting an option simply because it is generally true if it does not answer the specific query.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t2-fc01",
+      "topic": "nclex-c04-t2",
+      "front": "What is the central idea of priority-setting frameworks?",
+      "back": "Prioritization begins with identifying immediate threats to life or serious harm. Airway, breathing, circulation, acute changes in neurologic status, and uncontrolled bleeding may signal urgent needs, depending on the clinical context.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t2-fc02",
+      "topic": "nclex-c04-t2",
+      "front": "Name one practical study or clinical reasoning point for priority-setting frameworks.",
+      "back": "Assess when more information is needed and time allows.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t2-fc03",
+      "topic": "nclex-c04-t2",
+      "front": "What should you avoid when reviewing priority-setting frameworks?",
+      "back": "Delegation decisions depend on client stability, task predictability, staff competence, and applicable scope-of-practice rules. The registered nurse retains accountability for appropriate delegation and follow-up.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t3-fc01",
+      "topic": "nclex-c04-t3",
+      "front": "What is the central idea of eliminating options?",
+      "back": "Compare each option with the client’s findings and the exact query. Eliminate options that are unsafe, outside the nurse’s role, unrelated to the problem, or inconsistent with the information provided.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t3-fc02",
+      "topic": "nclex-c04-t3",
+      "front": "Name one practical study or clinical reasoning point for eliminating options.",
+      "back": "Ask whether the option answers the query, not merely whether it is true.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c04-t3-fc03",
+      "topic": "nclex-c04-t3",
+      "front": "What should you avoid when reviewing eliminating options?",
+      "back": "After narrowing the options, compare the remaining choices against urgency, safety, client-centeredness, and scope. Select the option that most directly meets the stated need.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c01-t2",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Recognizing item formats",
+      "paragraphs": [
+        "NCLEX-style items may use a variety of response formats. Depending on the current exam, these can include single-best-answer, multiple-response, matrix or grid, ordered response, cloze or drop-down, and case-study formats.",
+        "The interface instructions determine how many answers to select and how to enter the response. Never assume every item is a single-answer multiple-choice question."
+      ],
+      "bullets": [
+        "Read the directions for each item.",
+        "For multiple-response items, evaluate each option on its own merits."
+      ]
+    },
+    {
+      "heading": "Case studies and clinical judgment",
+      "paragraphs": [
+        "A case study presents linked clinical information and asks the candidate to make decisions as the client situation develops. Relevant data may appear in several parts of the case.",
+        "Use the clinical-judgment process: recognize relevant cues, analyze cues, prioritize hypotheses, generate solutions, take action, and evaluate outcomes."
+      ],
+      "bullets": [
+        "Separate relevant findings from background information.",
+        "Reassess when new information changes the priority."
+      ]
+    },
+    {
+      "heading": "Ordered and text-entry responses",
+      "paragraphs": [
+        "An ordered-response item asks the candidate to place steps or findings in a required sequence. A text-entry item requires a typed response and may have specific accepted-answer rules.",
+        "For sequence questions, distinguish what must occur first for safety from actions that may follow. For calculations, include units and follow the requested rounding instructions."
+      ],
+      "bullets": [
+        "Do not reorder steps based only on habit; use the clinical situation.",
+        "Check units, decimal placement, and requested format."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "single-best-answer",
+      "definition": "A key concept to understand when reviewing question item types."
+    },
+    {
+      "term": "multiple-response",
+      "definition": "A key concept to understand when reviewing question item types."
+    },
+    {
+      "term": "case study",
+      "definition": "A key concept to understand when reviewing question item types."
+    },
+    {
+      "term": "ordered response",
+      "definition": "A key concept to understand when reviewing question item types."
+    },
+    {
+      "term": "clinical judgment",
+      "definition": "A key concept to understand when reviewing question item types."
+    }
+  ]
+}

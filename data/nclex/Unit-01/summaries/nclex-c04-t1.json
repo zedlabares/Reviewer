@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c04-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Identify the situation and the query",
+      "paragraphs": [
+        "A clinical question contains a situation or event, a specific query, and response options. First determine what is happening to the client; then identify exactly what the question asks you to decide.",
+        "Do not add facts that are not provided. Avoid “what if” assumptions unless the question supplies evidence that makes them relevant."
+      ],
+      "bullets": [
+        "Read the stem and identify the client situation.",
+        "Restate the query in a few words before considering options."
+      ]
+    },
+    {
+      "heading": "Notice strategic wording",
+      "paragraphs": [
+        "Words such as first, initial, immediate, priority, best, and further teaching change the task. “First” asks for the initial action; “best” asks for the most appropriate response among the available options.",
+        "Also notice negative wording such as not or requires follow-up. Missing a negative word can reverse the meaning of the item."
+      ],
+      "bullets": [
+        "Underline or mentally flag the key task word.",
+        "Check for negative wording before selecting."
+      ]
+    },
+    {
+      "heading": "Use all available information",
+      "paragraphs": [
+        "Read the entire stem and every option. Consider abnormal findings, timing, client risk, and the stated setting. Avoid selecting an option simply because it is generally true if it does not answer the specific query."
+      ],
+      "bullets": [
+        "Match the option to the exact question asked.",
+        "Do not stop reading after finding one plausible option."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "event",
+      "definition": "A key concept to understand when reviewing reading the question."
+    },
+    {
+      "term": "event query",
+      "definition": "A key concept to understand when reviewing reading the question."
+    },
+    {
+      "term": "strategic words",
+      "definition": "A key concept to understand when reviewing reading the question."
+    },
+    {
+      "term": "reading into the question",
+      "definition": "A key concept to understand when reviewing reading the question."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c02-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Set goals and build a schedule",
+      "paragraphs": [
+        "Begin with realistic short-term and long-term goals. Break a large preparation task into manageable daily and weekly targets so progress can be monitored.",
+        "A written schedule should reflect available time, work or family obligations, and the learner’s most productive study periods. Consistency is more useful than an unrealistic plan that cannot be maintained."
+      ],
+      "bullets": [
+        "Set measurable goals for each study session.",
+        "Schedule focused sessions and planned breaks."
+      ]
+    },
+    {
+      "heading": "Create a productive environment",
+      "paragraphs": [
+        "Choose a study location that supports concentration and reduce avoidable distractions. Prepare the materials needed before beginning so study time is not lost searching for resources.",
+        "Study-session length should reflect the learner’s ability to focus. Quality and consistency matter more than simply accumulating hours."
+      ],
+      "bullets": [
+        "Silence nonessential notifications.",
+        "Use a quiet, comfortable, repeatable study space."
+      ]
+    },
+    {
+      "heading": "Use active review",
+      "paragraphs": [
+        "Use retrieval practice: attempt to recall a concept before looking at the answer. Follow this with spaced review over multiple days rather than rereading the same material repeatedly in one sitting.",
+        "Practice questions should be followed by rationale review and a record of concepts that need more work."
+      ],
+      "bullets": [
+        "Use flashcards and practice questions for recall.",
+        "Review errors and revisit difficult material after a delay."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "short-term goals",
+      "definition": "A key concept to understand when reviewing planning your study."
+    },
+    {
+      "term": "study schedule",
+      "definition": "A key concept to understand when reviewing planning your study."
+    },
+    {
+      "term": "focused study",
+      "definition": "A key concept to understand when reviewing planning your study."
+    },
+    {
+      "term": "retrieval practice",
+      "definition": "A key concept to understand when reviewing planning your study."
+    },
+    {
+      "term": "spaced review",
+      "definition": "A key concept to understand when reviewing planning your study."
+    }
+  ]
+}

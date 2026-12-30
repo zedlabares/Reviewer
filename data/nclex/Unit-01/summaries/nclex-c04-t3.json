@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c04-t3",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Evaluate each option",
+      "paragraphs": [
+        "Compare each option with the client’s findings and the exact query. Eliminate options that are unsafe, outside the nurse’s role, unrelated to the problem, or inconsistent with the information provided.",
+        "In multiple-response items, judge each option independently rather than trying to select a fixed number of answers."
+      ],
+      "bullets": [
+        "Remove clearly unsafe or irrelevant options.",
+        "Do not assume a pattern in the number of correct choices."
+      ]
+    },
+    {
+      "heading": "Avoid common traps",
+      "paragraphs": [
+        "An option may contain a true statement but still fail to answer the question. Be cautious of absolute wording when the clinical situation does not support it, and avoid choosing an intervention before identifying the priority problem.",
+        "Do not read extra details into the stem or change the scenario to make a preferred option seem correct."
+      ],
+      "bullets": [
+        "Ask whether the option answers the query, not merely whether it is true.",
+        "Use only the facts supplied and standard nursing principles."
+      ]
+    },
+    {
+      "heading": "Select and review",
+      "paragraphs": [
+        "After narrowing the options, compare the remaining choices against urgency, safety, client-centeredness, and scope. Select the option that most directly meets the stated need.",
+        "After practice, review why each distractor is less appropriate. This builds transferable reasoning rather than memorizing an answer."
+      ],
+      "bullets": [
+        "Choose the most directly relevant safe response.",
+        "Review distractors to identify the reasoning error."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "process of elimination",
+      "definition": "A key concept to understand when reviewing eliminating options."
+    },
+    {
+      "term": "distractor",
+      "definition": "A key concept to understand when reviewing eliminating options."
+    },
+    {
+      "term": "safety",
+      "definition": "A key concept to understand when reviewing eliminating options."
+    },
+    {
+      "term": "scope",
+      "definition": "A key concept to understand when reviewing eliminating options."
+    },
+    {
+      "term": "clinical relevance",
+      "definition": "A key concept to understand when reviewing eliminating options."
+    }
+  ]
+}

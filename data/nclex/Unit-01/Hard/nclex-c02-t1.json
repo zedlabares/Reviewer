@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c02-t1-hq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "type": "multiple-choice",
+      "question": "A learner reviews a question about planning your study and notices that one option is generally correct but does not address the immediate issue described. What is the best reasoning step?",
+      "explanation": "The correct response must answer the specific query and address the highest-priority issue supported by the supplied data. A generally true statement can still be an incorrect answer.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Select the option that most directly addresses the immediate risk in the stem."
+        },
+        {
+          "id": "b",
+          "text": "Choose the generally correct statement even if it does not answer the query."
+        },
+        {
+          "id": "c",
+          "text": "Add a possible complication that is not described and answer that scenario."
+        },
+        {
+          "id": "d",
+          "text": "Choose the option that would be easiest to perform."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "A true statement may be irrelevant to the query.",
+        "c": "Inventing a complication changes the scenario.",
+        "d": "Convenience is not the basis for clinical priority."
+      }
+    },
+    {
+      "id": "nclex-c02-t1-hq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "type": "enumeration",
+      "question": "When answering a question about planning your study, list two checks to make before submitting an answer.",
+      "explanation": "Possible checks: confirm the exact query and strategic wording; review all options; ensure the choice is supported by the stem; check safety and scope.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "answer": [
+        "confirm the exact query and strategic wording",
+        "review all options and check safety"
+      ]
+    },
+    {
+      "id": "nclex-c02-t1-hq03",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "hard",
+        "skill": "analysis"
+      },
+      "type": "matching",
+      "question": "Match each study or test-preparation term related to planning your study with its meaning.",
+      "pairs": [
+        {
+          "left": "Strategic wording",
+          "right": "A word that defines the task, such as first or priority"
+        },
+        {
+          "left": "Rationale review",
+          "right": "Examining why an answer is correct and alternatives are less appropriate"
+        }
+      ],
+      "explanation": "Strategic wording clarifies what the item asks. Rationale review strengthens the reasoning process and helps identify knowledge gaps.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook."
+      },
+      "status": "draft"
+    }
+  ]
+}

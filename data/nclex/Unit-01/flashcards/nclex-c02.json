@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c02-t1-fc01",
+      "topic": "nclex-c02-t1",
+      "front": "What is the central idea of planning your study?",
+      "back": "Begin with realistic short-term and long-term goals. Break a large preparation task into manageable daily and weekly targets so progress can be monitored.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c02-t1-fc02",
+      "topic": "nclex-c02-t1",
+      "front": "Name one practical study or clinical reasoning point for planning your study.",
+      "back": "Silence nonessential notifications.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c02-t1-fc03",
+      "topic": "nclex-c02-t1",
+      "front": "What should you avoid when reviewing planning your study?",
+      "back": "Use retrieval practice: attempt to recall a concept before looking at the answer. Follow this with spaced review over multiple days rather than rereading the same material repeatedly in one sitting.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c02-t2-fc01",
+      "topic": "nclex-c02-t2",
+      "front": "What is the central idea of managing test anxiety?",
+      "back": "Some anxiety before a high-stakes examination is expected. When anxiety interferes with concentration, use a brief, familiar calming routine and return attention to the next manageable task.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c02-t2-fc02",
+      "topic": "nclex-c02-t2",
+      "front": "Name one practical study or clinical reasoning point for managing test anxiety.",
+      "back": "Base confidence on preparation and review.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c02-t2-fc03",
+      "topic": "nclex-c02-t2",
+      "front": "What should you avoid when reviewing managing test anxiety?",
+      "back": "Prepare practical details in advance: confirm the test location, identification requirements, travel plan, and timing. Protect sleep and avoid last-minute cramming that disrupts rest.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    }
+  ]
+}

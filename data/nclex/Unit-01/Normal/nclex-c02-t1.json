@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c02-t1-mq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "type": "multiple-choice",
+      "question": "A candidate is reviewing planning your study and is unsure how to approach a practice item. Which response is most appropriate?",
+      "explanation": "Identifying the query and evaluating every option applies a consistent strategy. Length and position do not establish correctness, and items should be judged independently.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Identify what the question is asking, then evaluate each option."
+        },
+        {
+          "id": "b",
+          "text": "Choose the longest option because it is more detailed."
+        },
+        {
+          "id": "c",
+          "text": "Select the first option that sounds familiar."
+        },
+        {
+          "id": "d",
+          "text": "Assume the item follows the same pattern as the previous item."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Option length does not determine correctness.",
+        "c": "Familiarity alone does not show that an option answers the query.",
+        "d": "Each item must be evaluated on its own facts."
+      }
+    },
+    {
+      "id": "nclex-c02-t1-mq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "moderate",
+        "skill": "application"
+      },
+      "type": "identification",
+      "question": "When reviewing planning your study, name one useful action a learner can take after answering a practice question.",
+      "explanation": "Examples include reviewing the rationale, identifying the missed concept, or recording why a distractor was incorrect.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "answer": [
+        "review the rationale",
+        "identify the missed concept",
+        "record why a distractor was incorrect"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c02-t2",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Recognize and respond to anxiety",
+      "paragraphs": [
+        "Some anxiety before a high-stakes examination is expected. When anxiety interferes with concentration, use a brief, familiar calming routine and return attention to the next manageable task.",
+        "Slow breathing, grounding, and a structured preparation plan can help reduce avoidable stress. These strategies support preparation but do not guarantee a particular exam outcome."
+      ],
+      "bullets": [
+        "Use a steady breathing pattern if tension rises.",
+        "Focus on the item in front of you rather than predicting the result."
+      ]
+    },
+    {
+      "heading": "Preparation and confidence",
+      "paragraphs": [
+        "Confidence is strengthened by preparation, realistic goals, and familiarity with the testing process. Repeatedly changing study methods or comparing progress with others may increase uncertainty.",
+        "Use practice performance to identify content gaps, not as a definitive prediction of the licensure result."
+      ],
+      "bullets": [
+        "Base confidence on preparation and review.",
+        "Avoid treating a single practice score as a pass/fail prediction."
+      ]
+    },
+    {
+      "heading": "Before and during test day",
+      "paragraphs": [
+        "Prepare practical details in advance: confirm the test location, identification requirements, travel plan, and timing. Protect sleep and avoid last-minute cramming that disrupts rest.",
+        "During the exam, pause briefly when needed, read the item carefully, and work through the question using a consistent approach."
+      ],
+      "bullets": [
+        "Prepare logistics the day before.",
+        "Use a brief reset and return to the question when distracted."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "test anxiety",
+      "definition": "A key concept to understand when reviewing managing test anxiety."
+    },
+    {
+      "term": "grounding",
+      "definition": "A key concept to understand when reviewing managing test anxiety."
+    },
+    {
+      "term": "preparation routine",
+      "definition": "A key concept to understand when reviewing managing test anxiety."
+    },
+    {
+      "term": "self-efficacy",
+      "definition": "A key concept to understand when reviewing managing test anxiety."
+    }
+  ]
+}

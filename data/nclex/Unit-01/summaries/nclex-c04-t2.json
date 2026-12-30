@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c04-t2",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Safety and urgency",
+      "paragraphs": [
+        "Prioritization begins with identifying immediate threats to life or serious harm. Airway, breathing, circulation, acute changes in neurologic status, and uncontrolled bleeding may signal urgent needs, depending on the clinical context.",
+        "A framework supports judgment; it does not replace assessment. Use the client’s actual findings and the question’s setting to determine urgency."
+      ],
+      "bullets": [
+        "Address immediate threats before routine needs.",
+        "An unstable client generally takes priority over a stable client with an expected finding."
+      ]
+    },
+    {
+      "heading": "Assessment and action",
+      "paragraphs": [
+        "When the situation is unclear and no immediate emergency is evident, assessment may be needed before intervention. When a clear, time-critical threat is present, delaying an indicated action for a routine assessment can be unsafe.",
+        "Choose the action that addresses the highest-priority problem and is within the nurse’s role."
+      ],
+      "bullets": [
+        "Assess when more information is needed and time allows.",
+        "Act promptly when the emergency is clear."
+      ]
+    },
+    {
+      "heading": "Delegation and scope",
+      "paragraphs": [
+        "Delegation decisions depend on client stability, task predictability, staff competence, and applicable scope-of-practice rules. The registered nurse retains accountability for appropriate delegation and follow-up.",
+        "Do not delegate initial assessment, nursing judgment, or evaluation of outcomes to personnel who are not authorized to perform those functions."
+      ],
+      "bullets": [
+        "Match the task to the worker’s role and competence.",
+        "Provide clear directions and follow up on delegated care."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "priority",
+      "definition": "A key concept to understand when reviewing priority-setting frameworks."
+    },
+    {
+      "term": "airway breathing circulation",
+      "definition": "A key concept to understand when reviewing priority-setting frameworks."
+    },
+    {
+      "term": "stable versus unstable",
+      "definition": "A key concept to understand when reviewing priority-setting frameworks."
+    },
+    {
+      "term": "delegation",
+      "definition": "A key concept to understand when reviewing priority-setting frameworks."
+    },
+    {
+      "term": "scope of practice",
+      "definition": "A key concept to understand when reviewing priority-setting frameworks."
+    }
+  ]
+}

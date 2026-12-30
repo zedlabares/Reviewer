@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c03-t1-fc01",
+      "topic": "nclex-c03-t1",
+      "front": "What is the central idea of study notes and reflections?",
+      "back": "Notes should capture the concept, the reason it matters for nursing care, and a brief example or cue that helps recall it. Copying long passages is less useful than summarizing ideas in one’s own words.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c03-t1-fc02",
+      "topic": "nclex-c03-t1",
+      "front": "Name one practical study or clinical reasoning point for study notes and reflections.",
+      "back": "Record the cue that should have changed the answer.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c03-t1-fc03",
+      "topic": "nclex-c03-t1",
+      "front": "What should you avoid when reviewing study notes and reflections?",
+      "back": "Use a repeating cycle of study, retrieval, feedback, and later review. Revisit challenging material after increasing intervals while continuing to check retention.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    }
+  ]
+}

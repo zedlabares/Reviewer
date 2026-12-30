@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "nclex-c01-t1-fc01",
+      "topic": "nclex-c01-t1",
+      "front": "What is the central idea of exam format and test plan?",
+      "back": "The NCLEX-RN is a licensure examination used to assess whether a candidate demonstrates the nursing knowledge and judgment needed for safe entry-level practice. It is not a school subject test or a measure of memorized facts alone.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t1-fc02",
+      "topic": "nclex-c01-t1",
+      "front": "Name one practical study or clinical reasoning point for exam format and test plan.",
+      "back": "Read the complete item before answering.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t1-fc03",
+      "topic": "nclex-c01-t1",
+      "front": "What should you avoid when reviewing exam format and test plan?",
+      "back": "Use the official test plan as a map for organizing study. Compare it with personal strengths and gaps, then allocate more review time to weak areas while maintaining broad coverage.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t2-fc01",
+      "topic": "nclex-c01-t2",
+      "front": "What is the central idea of question item types?",
+      "back": "NCLEX-style items may use a variety of response formats. Depending on the current exam, these can include single-best-answer, multiple-response, matrix or grid, ordered response, cloze or drop-down, and case-study formats.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t2-fc02",
+      "topic": "nclex-c01-t2",
+      "front": "Name one practical study or clinical reasoning point for question item types.",
+      "back": "Separate relevant findings from background information.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t2-fc03",
+      "topic": "nclex-c01-t2",
+      "front": "What should you avoid when reviewing question item types?",
+      "back": "An ordered-response item asks the candidate to place steps or findings in a required sequence. A text-entry item requires a typed response and may have specific accepted-answer rules.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t3-fc01",
+      "topic": "nclex-c01-t3",
+      "front": "What is the central idea of registration and test day?",
+      "back": "Licensure applications and NCLEX registration are related but distinct administrative steps. Candidates must meet the requirements of the nursing regulatory body where they seek licensure and follow the current examination registration process.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t3-fc02",
+      "topic": "nclex-c01-t3",
+      "front": "Name one practical study or clinical reasoning point for registration and test day.",
+      "back": "Confirm the exact identification requirements in advance.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nclex-c01-t3-fc03",
+      "topic": "nclex-c01-t3",
+      "front": "What should you avoid when reviewing registration and test day?",
+      "back": "Testing centers use security procedures to protect examination integrity. Candidates should follow instructions about personal belongings, breaks, and permitted materials.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft"
+    }
+  ]
+}

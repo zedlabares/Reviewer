@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "nclex-c02-t1-eq01",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "type": "multiple-choice",
+      "question": "While reviewing planning your study, which action best supports the key principle?",
+      "explanation": "The first option directly applies the topic principle. The other options undermine careful preparation or reasoning.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Choose an action that follows the stated guidance."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the instructions and guess."
+        },
+        {
+          "id": "c",
+          "text": "Add facts not given in the situation."
+        },
+        {
+          "id": "d",
+          "text": "Skip the review of the rationale."
+        }
+      ],
+      "answer": "a",
+      "choiceNotes": {
+        "b": "Ignoring instructions is unsafe and does not apply the principle.",
+        "c": "Adding unsupported facts is reading into the question.",
+        "d": "Reviewing rationales is an important part of learning."
+      }
+    },
+    {
+      "id": "nclex-c02-t1-eq02",
+      "revision": 1,
+      "tags": {
+        "subject": "nclex-u01",
+        "chapter": "nclex-c02",
+        "topic": "nclex-c02-t1",
+        "difficulty": "easy",
+        "skill": "understanding"
+      },
+      "type": "true-false",
+      "question": "When reviewing planning your study, a learner should use the information and instructions actually provided rather than inventing additional facts.",
+      "explanation": "True. The question should be answered from the supplied scenario and relevant nursing knowledge.",
+      "source": {
+        "kind": "supplementary",
+        "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+      },
+      "status": "draft",
+      "answer": true
+    }
+  ]
+}

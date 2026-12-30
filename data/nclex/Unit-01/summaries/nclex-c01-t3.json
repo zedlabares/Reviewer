@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c01-t3",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Registration and eligibility",
+      "paragraphs": [
+        "Licensure applications and NCLEX registration are related but distinct administrative steps. Candidates must meet the requirements of the nursing regulatory body where they seek licensure and follow the current examination registration process.",
+        "Eligibility authorization and scheduling instructions must be followed as issued. Requirements, fees, deadlines, and identification rules can change, so confirm them with the official regulator and Pearson VUE candidate materials."
+      ],
+      "bullets": [
+        "Use the regulator’s current instructions.",
+        "Keep registration details and confirmation notices accessible and secure."
+      ]
+    },
+    {
+      "heading": "Identification and arrival",
+      "paragraphs": [
+        "Before test day, review the current candidate bulletin for acceptable identification, name-matching requirements, arrival expectations, and prohibited items. A mismatch between registration details and identification can delay or prevent admission.",
+        "Plan the route and allow extra time for travel and check-in. Follow test-center staff directions and security procedures."
+      ],
+      "bullets": [
+        "Confirm the exact identification requirements in advance.",
+        "Plan transport and arrival with a time buffer."
+      ]
+    },
+    {
+      "heading": "Test-center conduct",
+      "paragraphs": [
+        "Testing centers use security procedures to protect examination integrity. Candidates should follow instructions about personal belongings, breaks, and permitted materials.",
+        "If an issue occurs, notify the test-center staff promptly and follow the official process rather than attempting to resolve a technical or administrative issue independently."
+      ],
+      "bullets": [
+        "Know the break and check-in rules before the exam.",
+        "Report problems promptly and factually."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "licensure regulator",
+      "definition": "A key concept to understand when reviewing registration and test day."
+    },
+    {
+      "term": "authorization to test",
+      "definition": "A key concept to understand when reviewing registration and test day."
+    },
+    {
+      "term": "candidate bulletin",
+      "definition": "A key concept to understand when reviewing registration and test day."
+    },
+    {
+      "term": "test-center security",
+      "definition": "A key concept to understand when reviewing registration and test day."
+    }
+  ]
+}

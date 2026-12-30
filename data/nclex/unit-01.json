@@ -1,1 +1,129 @@
-{"schemaVersion":1,"id":"nclex-u01","title":"Unit 1: NCLEX-RN Exam Preparation","description":"NCLEX-RN review. Unit and chapter titles follow the Saunders outline.","chapters":[{"id":"nclex-c01","title":"1. The NCLEX-RN Examination","description":"Saunders 7th edition, printed page 2. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c01-t1","title":"Exam format and test plan","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c01-t2","title":"Question item types","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c01-t3","title":"Registration and test day","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c02","title":"2. Pathways to Success","description":"Saunders 7th edition, printed page 14. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c02-t1","title":"Planning your study","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c02-t2","title":"Managing test anxiety","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c03","title":"3. The NCLEX-RN Examination from a Graduate\u2019s Perspective","description":"Saunders 7th edition, printed page 18. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c03-t1","title":"Study notes and reflections","description":"Suggested subtopic. Check it against your book."}]},{"id":"nclex-c04","title":"4. Test-Taking Strategies","description":"Saunders 7th edition, printed page 20. Subtopics are suggestions, not taken from the book.","topics":[{"id":"nclex-c04-t1","title":"Reading the question","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c04-t2","title":"Priority-setting frameworks","description":"Suggested subtopic. Check it against your book."},{"id":"nclex-c04-t3","title":"Eliminating options","description":"Suggested subtopic. Check it against your book."}]}]}
+{
+  "schemaVersion": 1,
+  "id": "nclex-u01",
+  "title": "Unit 1: NCLEX-RN Exam Preparation",
+  "description": "NCLEX-RN review. Unit and chapter titles follow the Saunders outline.",
+  "chapters": [
+    {
+      "id": "nclex-c01",
+      "title": "1. The NCLEX-RN Examination",
+      "description": "Saunders 7th edition, printed page 2. Subtopics are suggestions, not taken from the book.",
+      "topics": [
+        {
+          "id": "nclex-c01-t1",
+          "title": "Exam format and test plan",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c01-t1.json"
+        },
+        {
+          "id": "nclex-c01-t2",
+          "title": "Question item types",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c01-t2.json"
+        },
+        {
+          "id": "nclex-c01-t3",
+          "title": "Registration and test day",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c01-t3.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-01/Easy/nclex-c01-t1.json",
+        "data/nclex/Unit-01/Normal/nclex-c01-t1.json",
+        "data/nclex/Unit-01/Hard/nclex-c01-t1.json",
+        "data/nclex/Unit-01/Easy/nclex-c01-t2.json",
+        "data/nclex/Unit-01/Normal/nclex-c01-t2.json",
+        "data/nclex/Unit-01/Hard/nclex-c01-t2.json",
+        "data/nclex/Unit-01/Easy/nclex-c01-t3.json",
+        "data/nclex/Unit-01/Normal/nclex-c01-t3.json",
+        "data/nclex/Unit-01/Hard/nclex-c01-t3.json"
+      ],
+      "flashcards": "data/nclex/Unit-01/flashcards/nclex-c01.json"
+    },
+    {
+      "id": "nclex-c02",
+      "title": "2. Pathways to Success",
+      "description": "Saunders 7th edition, printed page 14. Subtopics are suggestions, not taken from the book.",
+      "topics": [
+        {
+          "id": "nclex-c02-t1",
+          "title": "Planning your study",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c02-t1.json"
+        },
+        {
+          "id": "nclex-c02-t2",
+          "title": "Managing test anxiety",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c02-t2.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-01/Easy/nclex-c02-t1.json",
+        "data/nclex/Unit-01/Normal/nclex-c02-t1.json",
+        "data/nclex/Unit-01/Hard/nclex-c02-t1.json",
+        "data/nclex/Unit-01/Easy/nclex-c02-t2.json",
+        "data/nclex/Unit-01/Normal/nclex-c02-t2.json",
+        "data/nclex/Unit-01/Hard/nclex-c02-t2.json"
+      ],
+      "flashcards": "data/nclex/Unit-01/flashcards/nclex-c02.json"
+    },
+    {
+      "id": "nclex-c03",
+      "title": "3. The NCLEX-RN Examination from a Graduate’s Perspective",
+      "description": "Saunders 7th edition, printed page 18. Subtopics are suggestions, not taken from the book.",
+      "topics": [
+        {
+          "id": "nclex-c03-t1",
+          "title": "Study notes and reflections",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c03-t1.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-01/Easy/nclex-c03-t1.json",
+        "data/nclex/Unit-01/Normal/nclex-c03-t1.json",
+        "data/nclex/Unit-01/Hard/nclex-c03-t1.json"
+      ],
+      "flashcards": "data/nclex/Unit-01/flashcards/nclex-c03.json"
+    },
+    {
+      "id": "nclex-c04",
+      "title": "4. Test-Taking Strategies",
+      "description": "Saunders 7th edition, printed page 20. Subtopics are suggestions, not taken from the book.",
+      "topics": [
+        {
+          "id": "nclex-c04-t1",
+          "title": "Reading the question",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c04-t1.json"
+        },
+        {
+          "id": "nclex-c04-t2",
+          "title": "Priority-setting frameworks",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c04-t2.json"
+        },
+        {
+          "id": "nclex-c04-t3",
+          "title": "Eliminating options",
+          "description": "Suggested subtopic. Check it against your book.",
+          "summary": "data/nclex/Unit-01/summaries/nclex-c04-t3.json"
+        }
+      ],
+      "questions": [
+        "data/nclex/Unit-01/Easy/nclex-c04-t1.json",
+        "data/nclex/Unit-01/Normal/nclex-c04-t1.json",
+        "data/nclex/Unit-01/Hard/nclex-c04-t1.json",
+        "data/nclex/Unit-01/Easy/nclex-c04-t2.json",
+        "data/nclex/Unit-01/Normal/nclex-c04-t2.json",
+        "data/nclex/Unit-01/Hard/nclex-c04-t2.json",
+        "data/nclex/Unit-01/Easy/nclex-c04-t3.json",
+        "data/nclex/Unit-01/Normal/nclex-c04-t3.json",
+        "data/nclex/Unit-01/Hard/nclex-c04-t3.json"
+      ],
+      "flashcards": "data/nclex/Unit-01/flashcards/nclex-c04.json"
+    }
+  ]
+}

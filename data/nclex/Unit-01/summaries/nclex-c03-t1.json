@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "topic": "nclex-c03-t1",
+  "status": "draft",
+  "source": {
+    "kind": "supplementary",
+    "note": "Original study material aligned to the Saunders 7th-edition chapter topics; not copied from the textbook. Confirm current exam policies with the official NCLEX/NCSBN candidate resources."
+  },
+  "sections": [
+    {
+      "heading": "Keep useful study notes",
+      "paragraphs": [
+        "Notes should capture the concept, the reason it matters for nursing care, and a brief example or cue that helps recall it. Copying long passages is less useful than summarizing ideas in one’s own words.",
+        "Organize notes by topic and make them easy to revisit. Use headings, concise definitions, and links between related concepts."
+      ],
+      "bullets": [
+        "Write concise summaries in your own words.",
+        "Record why a missed answer was incorrect."
+      ]
+    },
+    {
+      "heading": "Reflect on learning",
+      "paragraphs": [
+        "Reflection helps identify patterns in performance. After a practice session, ask what was understood, what was missed, and what should be reviewed next.",
+        "Separate a knowledge gap from a test-taking error. A knowledge gap needs content review; a reading or prioritization error needs deliberate strategy practice."
+      ],
+      "bullets": [
+        "Record the cue that should have changed the answer.",
+        "Choose one concrete next action after each review."
+      ]
+    },
+    {
+      "heading": "Build a review cycle",
+      "paragraphs": [
+        "Use a repeating cycle of study, retrieval, feedback, and later review. Revisit challenging material after increasing intervals while continuing to check retention.",
+        "Keep the review plan flexible: adjust it when new evidence shows that a topic remains weak or has become well established."
+      ],
+      "bullets": [
+        "Track topics rather than only hours studied.",
+        "Return to difficult material after a delay."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "reflection",
+      "definition": "A key concept to understand when reviewing study notes and reflections."
+    },
+    {
+      "term": "retrieval practice",
+      "definition": "A key concept to understand when reviewing study notes and reflections."
+    },
+    {
+      "term": "learning gap",
+      "definition": "A key concept to understand when reviewing study notes and reflections."
+    },
+    {
+      "term": "review cycle",
+      "definition": "A key concept to understand when reviewing study notes and reflections."
+    }
+  ]
+}
