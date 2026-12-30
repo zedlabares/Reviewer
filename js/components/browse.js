@@ -27,9 +27,8 @@ export function find({ subjects }, level, id) {
 export function counts({ questions, cards }, topics) {
   const ids = new Set(arr(topics).map(t => t.id));
   const bank = questions.filter(q => ids.has(q.data.tags?.topic));
-  const verified = bank.filter(q => q.data.status === 'verified').length;
   const deck = cards.filter(c => ids.has(c.data.topic)).length;
-  return `Questions: ${verified} verified, ${bank.length - verified} draft. Flashcards: ${deck}.`;
+  return `Questions: ${bank.length}. Flashcards: ${deck}.`;
 }
 
 export const linkList = items => list(items.map(({ to, title, lines = [] }) => [

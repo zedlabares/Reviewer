@@ -75,8 +75,8 @@ async function readContent(read) {
 }
 
 /** Questions without errors. Exams must pass verifiedOnly. */
-export function usableQuestions({ questions, issues }, { verifiedOnly = false } = {}) {
+export function usableQuestions({ questions, issues }) {
   const bad = new Set(issues.filter(i => i.level === 'error').map(i => i.id));
   return questions.map(q => q.data)
-    .filter(q => !bad.has(q.id) && (!verifiedOnly || q.status === 'verified'));
+    .filter(q => !bad.has(q.id));
 }

@@ -7,7 +7,6 @@ const rich = text => String(text).split('**').map((part, i) => (i % 2 ? h('mark'
 export function summaryView(summary) {
   if (!summary) return [note('No summary is available for this topic.')];
   return [
-    summary.status !== 'verified' ? note('Draft: not yet verified.') : '',
     ...arr(summary.sections).map(s => h('section', {}, h('h3', {}, s.heading),
       ...[s.body, ...arr(s.paragraphs)].filter(Boolean).map(p => h('p', {}, ...rich(p))),
       arr(s.bullets).length ? h('ul', {}, ...s.bullets.map(b => h('li', {}, ...rich(b)))) : '')),

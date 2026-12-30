@@ -70,7 +70,7 @@ export function quizView(questions, saved, best, save) {
 
     const correct = answered && isCorrect(q, given);
     box.replaceChildren(
-      note(`Question ${state.index + 1} of ${questions.length}. Score: ${soFar}.${q.status === 'verified' ? '' : ' Draft question.'}`),
+      note(`Question ${state.index + 1} of ${questions.length}. Score: ${soFar}.`),
       q.scenario ? h('p', {}, q.scenario) : '',
       h('p', { tabindex: '-1', 'data-focus': !answered }, h('strong', {}, q.question)),
       h('div', { class: 'choices' }, ...controls),

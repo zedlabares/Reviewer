@@ -36,9 +36,8 @@ export const examsView = () => contentPage(loaded => {
     };
     const types = TYPES.map(([v, t]) => ({ v, ...check(t, true) }));
     const randomize = check('Randomize question order', true);
-    const drafts = check('Include draft (unverified) questions', false);
     const info = h('p', { role: 'status' });
-    const pool = () => usableQuestions(content, { verifiedOnly: !drafts.input.checked }).filter(q =>
+    const pool = () => usableQuestions(content).filter(q =>
       (subject.value === 'nclex-' ? q.tags.subject.startsWith('nclex-') : q.tags.subject === subject.value) && (!difficulty.value || q.tags.difficulty === difficulty.value)
       && types.some(t => t.input.checked && t.v === q.type));
     const start = button('Start exam', () => {
@@ -53,12 +52,12 @@ export const examsView = () => contentPage(loaded => {
     const refresh = () => {
       const n = pool().length;
       info.textContent = n ? `${n} matching questions. The exam uses up to the number you choose.`
-        : 'No matching questions. Verify questions, or include drafts for testing.';
+        : 'No matching questions. Choose another unit, difficulty, or question type.';
       start.disabled = !n;
     };
     const form = h('div', { class: 'panel' }, field('Title', title), field('Subject', subject), field('Difficulty', difficulty),
       field('Number of questions', count), field('Time limit in minutes (0 for none)', minutes),
-      ...types.map(t => t.node), randomize.node, drafts.node, info, start);
+      ...types.map(t => t.node), randomize.node, info, start);
     form.addEventListener('change', refresh);
     refresh();
 
@@ -113,7 +112,7 @@ export const examsView = () => contentPage(loaded => {
       prev.disabled = exam.index === 0;
       next.disabled = exam.index === exam.questions.length - 1;
       body.replaceChildren(
-        note(`Question ${exam.index + 1} of ${exam.questions.length}${q.status === 'verified' ? '' : ' (draft)'}`),
+        note(`Question ${exam.index + 1} of ${exam.questions.length}`),
         q.scenario ? h('p', {}, q.scenario) : '', h('p', {}, h('strong', {}, q.question)), input,
         row(prev, next, button(flagged ? 'Remove flag' : 'Flag', () => {
           exam.flags = flagged ? exam.flags.filter(f => f !== q.id) : [...exam.flags, q.id];

@@ -12,11 +12,10 @@ const broken = change => loadContent(async path => {
   return data;
 });
 
-test('sample content loads cleanly and is all draft', async () => {
+test('sample content loads cleanly and all valid questions are usable', async () => {
   const content = await loadContent(read);
   assert.deepEqual(content.issues, []);
-  assert.equal(usableQuestions(content).length, 68);
-  assert.equal(usableQuestions(content, { verifiedOnly: true }).length, 0);
+  assert.equal(usableQuestions(content).length, 308);
 });
 
 const cases = [
@@ -27,7 +26,6 @@ const cases = [
   ['empty identification answers', q => { q[3].answer = []; }, /accepted answers/],
   ['duplicate id', q => { q[1].id = q[0].id; }, /Duplicate id/],
   ['duplicate question', q => q.push({ ...q[3], id: 'copy' }), /Duplicate of/],
-  ['unverified "verified"', q => { q[0].status = 'verified'; }, /verifiedBy/],
   ['reference without document', q => { q[0].source = { kind: 'reference' }; }, /Missing document/],
   ['non-object item', q => q.push(null), /not an object/],
 ];
@@ -40,7 +38,7 @@ for (const [name, change, expected] of cases) {
 
 test('invalid questions are excluded', async () => {
   const content = await broken(q => { q[0].answer = 'z'; });
-  assert.equal(usableQuestions(content).length, 67);
+  assert.equal(usableQuestions(content).length, 307);
 });
 
 test('reports unreadable files', async () => {

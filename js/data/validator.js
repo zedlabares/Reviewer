@@ -1,7 +1,6 @@
 export const TYPES = ['multiple-choice', 'true-false', 'identification', 'enumeration', 'matching'];
 export const DIFFICULTIES = ['easy', 'moderate', 'hard'];
 export const SKILLS = ['understanding', 'application', 'analysis', 'problem-solving'];
-const STATUSES = ['draft', 'verified'];
 
 const filled = v => typeof v === 'string' && v.trim() !== '';
 const items = v => (Array.isArray(v) ? v : []);
@@ -28,14 +27,11 @@ export function validate({ subjects, summaries, questions, cards }) {
     ids.add(id);
   };
   const checkReview = entry => {
-    const { source, status, verifiedBy, verifiedOn } = entry.data;
+    const { source } = entry.data;
     if (source?.kind === 'reference') {
       need(entry, source, 'document');
       if (!filled(source.location)) report(entry, 'Reference has no page or section', 'warning');
     } else if (source?.kind !== 'supplementary') report(entry, 'source.kind must be reference or supplementary');
-    if (!STATUSES.includes(status)) report(entry, 'status must be draft or verified');
-    if (status === 'verified' && !(filled(verifiedBy) && filled(verifiedOn)))
-      report(entry, 'Verified content needs verifiedBy and verifiedOn');
   };
 
   for (const entry of subjects) {

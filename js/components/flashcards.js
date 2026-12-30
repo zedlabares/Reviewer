@@ -71,7 +71,7 @@ export function flashcardsView(cards, saved, save) {
       return;
     }
     face.replaceChildren(
-      h('small', {}, `${flipped ? 'Answer' : 'Question'}${card.status === 'verified' ? '' : ' (draft)'}`),
+      h('small', {}, `${flipped ? 'Answer' : 'Question'}`),
       h('span', {}, flipped ? card.back : card.front),
       h('small', {}, flipped ? 'Rate how well you knew it' : 'Select to show the answer'));
     count.textContent = `Card ${index + 1} of ${session.length}. Answers revealed: ${seen.size}.`;
